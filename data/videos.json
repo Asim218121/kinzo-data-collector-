@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:54:24.861Z",
+  "generatedAt": "2026-12-07T08:54:05.907Z",
   "source": "Wikimedia Commons + Pexels verified-source curated sample",
   "videos": [
     {
@@ -433,9 +433,11 @@
     }
   ],
   "errors": [
-    "winter weather: HTTP 429",
     "wildfire: HTTP 429",
-    "earthquake: HTTP 429"
+    "earthquake: HTTP 429",
+    "volcano eruption: HTTP 429",
+    "tsunami: HTTP 429",
+    "satellite weather: HTTP 429"
   ],
   "dateMeaning": "Upload date only when provided; original recording dates unknown"
 }
