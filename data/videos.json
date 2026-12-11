@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:29:18.128Z",
+  "generatedAt": "2026-12-11T15:43:45.452Z",
   "source": "Wikimedia Commons + Pexels verified-source curated sample",
   "videos": [
     {
@@ -433,7 +433,7 @@
     }
   ],
   "errors": [
-    "wildfire: HTTP 429"
+    "satellite weather: HTTP 429"
   ],
   "dateMeaning": "Upload date only when provided; original recording dates unknown"
 }
