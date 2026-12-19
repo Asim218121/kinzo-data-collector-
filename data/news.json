@@ -1,8 +1,200 @@
 {
-  "generatedAt": "2026-12-19T12:18:41.418Z",
+  "generatedAt": "2026-12-19T19:08:09.642Z",
   "source": "Google News RSS publisher links",
   "dateMeaning": "Publisher-reported article date, not footage recording date",
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVnd5dVc1R0FveVV2ZTRVaElSNlA3VjZpd2x6cmd1YnREWXhXeDVySzV3bkpZeVRlNVRLN29CX2Vzc2lZemMxV0tYTEIybDI0MFZ3Y0I4ZE1qeEk4c0t5ZEFZZmR4VHVRN1NTYWI0OGNWeGo5YmI5YnlCM3g4a0JvVkMtM0ZzWVBKVUNJ0gGQAUFVX3lxTFB6RE9XenVCZ1JCOG5yc0tINkRPcWNFWVlGWE9DcHhQa2xVT0NIWFk1cWV2VEtjWUp3ZVhNaGFoYXFtRkFuMmkxck1TM1g4YTR5VUhkWGY4RjlIQkF2ZTBsU05KVl9BVnFtaG9kWFZzMG1jLURLU2JxWHBMV0NYbzVFYzkteG0zdHQ3aVIxRVVtSA?oc=5",
+      "title": "Winter storm warning issued as snow, strong winds threaten Christmas travel in SoCal - KTLA",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVnd5dVc1R0FveVV2ZTRVaElSNlA3VjZpd2x6cmd1YnREWXhXeDVySzV3bkpZeVRlNVRLN29CX2Vzc2lZemMxV0tYTEIybDI0MFZ3Y0I4ZE1qeEk4c0t5ZEFZZmR4VHVRN1NTYWI0OGNWeGo5YmI5YnlCM3g4a0JvVkMtM0ZzWVBKVUNJ0gGQAUFVX3lxTFB6RE9XenVCZ1JCOG5yc0tINkRPcWNFWVlGWE9DcHhQa2xVT0NIWFk1cWV2VEtjWUp3ZVhNaGFoYXFtRkFuMmkxck1TM1g4YTR5VUhkWGY4RjlIQkF2ZTBsU05KVl9BVnFtaG9kWFZzMG1jLURLU2JxWHBMV0NYbzVFYzkteG0zdHQ3aVIxRVVtSA?oc=5",
+      "provider": "KTLA",
+      "publishedAt": "2026-12-19T18:05:34.000Z",
+      "recordedAt": null,
+      "topic": "California coastal waves storm",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOTVfOE9NOEgzeE5xcEVXd1pabHZiTHd3UlZ3Wnc0Q2tRSTVkR0M1a2FpY1FmSHZBZFAtbkoyQVY3eEQtbmpJbVV6aFBYUThtc1ZSdHE4QzFHd3k2U1lsTEFPV1ZHNW1yNUFPWXpJNDdKRmduY3FYZDNBM0p2RFJNTXhFbHlkTjJlVTljbUYyLXNydG1VVVhybmpYa0VSTFBVZnY1OVI3SV9WNEwtVkV1Sg?oc=5",
+      "title": "King tides hit California coast as supermoon nears - The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOTVfOE9NOEgzeE5xcEVXd1pabHZiTHd3UlZ3Wnc0Q2tRSTVkR0M1a2FpY1FmSHZBZFAtbkoyQVY3eEQtbmpJbVV6aFBYUThtc1ZSdHE4QzFHd3k2U1lsTEFPV1ZHNW1yNUFPWXpJNDdKRmduY3FYZDNBM0p2RFJNTXhFbHlkTjJlVTljbUYyLXNydG1VVVhybmpYa0VSTFBVZnY1OVI3SV9WNEwtVkV1Sg?oc=5",
+      "provider": "The Weather Channel",
+      "publishedAt": "2026-12-19T17:51:20.000Z",
+      "recordedAt": null,
+      "topic": "California coastal waves storm",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WV0VwMmg3S1h0UHliNml2MEd5ZmxuNVFkUnRZS0RDMC1YVHJRUWcwVG1oUHRpSWJYalNBSmotY0E4b05iVWw0SFgxemtTdXZIbEpJakc5cndPdnltdEk4bEZmQ2VXNk1SY1BIZA?oc=5",
+      "title": "A beautiful weekend followed by a big front next week - News 9",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WV0VwMmg3S1h0UHliNml2MEd5ZmxuNVFkUnRZS0RDMC1YVHJRUWcwVG1oUHRpSWJYalNBSmotY0E4b05iVWw0SFgxemtTdXZIbEpJakc5cndPdnltdEk4bEZmQ2VXNk1SY1BIZA?oc=5",
+      "provider": "News 9",
+      "publishedAt": "2026-12-19T17:36:57.000Z",
+      "recordedAt": null,
+      "topic": "US weather storm forecast",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnlIWjZVd05FWG8xaUdZajlvbE10QmE3U0lGQmlsNjdpcW1QQUhPa1ZicUxJdkVKTjFsSnBka0pvSU92dVJLcE9HZ0drR0k5QVdaX0NrTkU1MkhveG5LZ1ZYNTJjSThFa3BiSGRCaVhZa0dGekdTdzZOR2xJOWJlQk1Rc3E1X0pPZWZGdUFENA?oc=5",
+      "title": "White Christmas 2026 forecast: Chances may hinge on holiday week storm - The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnlIWjZVd05FWG8xaUdZajlvbE10QmE3U0lGQmlsNjdpcW1QQUhPa1ZicUxJdkVKTjFsSnBka0pvSU92dVJLcE9HZ0drR0k5QVdaX0NrTkU1MkhveG5LZ1ZYNTJjSThFa3BiSGRCaVhZa0dGekdTdzZOR2xJOWJlQk1Rc3E1X0pPZWZGdUFENA?oc=5",
+      "provider": "The Weather Channel",
+      "publishedAt": "2026-12-19T16:19:00.000Z",
+      "recordedAt": null,
+      "topic": "US weather storm forecast",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nOEQwd1RwMlR5aHN1akRHcVQxdkxpcVVtMGJZWkxramxadnhBOWVheUwxNE9DVUx1SWVGYUpOekVkWC1UdVYxMGtiOXBobnBpV25NQ21HdllHWmhNb3N3S1AwYjAwX3pMS0h4UTFYYk5FcXJfZ2xqRQ?oc=5",
+      "title": "Christmas week storm could snarl holiday travel for millions - The Weather Channel",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nOEQwd1RwMlR5aHN1akRHcVQxdkxpcVVtMGJZWkxramxadnhBOWVheUwxNE9DVUx1SWVGYUpOekVkWC1UdVYxMGtiOXBobnBpV25NQ21HdllHWmhNb3N3S1AwYjAwX3pMS0h4UTFYYk5FcXJfZ2xqRQ?oc=5",
+      "provider": "The Weather Channel",
+      "publishedAt": "2026-12-19T15:18:00.000Z",
+      "recordedAt": null,
+      "topic": "US weather storm forecast",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3Q1ejZqWVBwdTZCX2Y3VUJ2RXBEVjhPU3A1bm5IUUFTb0FrYm9ObHU1SnVUV3pqWkNUVmxJOWNXdldwSjJJc21ld29IOG5VYUtFWnNuVE9lcm00NGo4cXlLM05pUzdndnlsUW1CajU0R0FueFNDdXhkUE5sSEpfZW1KYVFmR0pLRmJDQmJ6NWVycUZGMzgzQtIBngFBVV95cUxQUFM0UlllelRPTXBhZGlZM0lUaDl6eG9ZOEhkYzJHQkNhZUEyQjA0VE9LYlhFQmEzTEpZSG93ckM0ak52MHpuY3dicDJBaURLNjB3RmpObm9HY3pKVU1KWjFtYnFybExYM21OVWRpemJIZDhDZm5oZDBZTFZ2UlpocU1TSjFOeElyWUxrTnZRcGRxcWdoQ2RCMkk2ZXR6UQ?oc=5",
+      "title": "Winter Storm Warning This Sunday And Monday - myMotherLode.com",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3Q1ejZqWVBwdTZCX2Y3VUJ2RXBEVjhPU3A1bm5IUUFTb0FrYm9ObHU1SnVUV3pqWkNUVmxJOWNXdldwSjJJc21ld29IOG5VYUtFWnNuVE9lcm00NGo4cXlLM05pUzdndnlsUW1CajU0R0FueFNDdXhkUE5sSEpfZW1KYVFmR0pLRmJDQmJ6NWVycUZGMzgzQtIBngFBVV95cUxQUFM0UlllelRPTXBhZGlZM0lUaDl6eG9ZOEhkYzJHQkNhZUEyQjA0VE9LYlhFQmEzTEpZSG93ckM0ak52MHpuY3dicDJBaURLNjB3RmpObm9HY3pKVU1KWjFtYnFybExYM21OVWRpemJIZDhDZm5oZDBZTFZ2UlpocU1TSjFOeElyWUxrTnZRcGRxcWdoQ2RCMkk2ZXR6UQ?oc=5",
+      "provider": "myMotherLode.com",
+      "publishedAt": "2026-12-19T14:36:53.000Z",
+      "recordedAt": null,
+      "topic": "California snowstorm Sierra Nevada",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40TjczODBhUEVEVkJHTTRqRVhwaDdHNE1oX0VTckRIOXFncDZfVnNHSXFDenRQaWZPYnpmbXp1WjdMbjBpbndWM2ttODBXSWc2d2dKR0VOSm1heE1lZUswc2NNOUI?oc=5",
+      "title": "El Niño Shapes US Winter Weather Outlook for 2027 - Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40TjczODBhUEVEVkJHTTRqRVhwaDdHNE1oX0VTckRIOXFncDZfVnNHSXFDenRQaWZPYnpmbXp1WjdMbjBpbndWM2ttODBXSWc2d2dKR0VOSm1heE1lZUswc2NNOUI?oc=5",
+      "provider": "Peradaban.id",
+      "publishedAt": "2026-12-19T14:27:44.000Z",
+      "recordedAt": null,
+      "topic": "polar vortex winter North America",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmZMWmxkMTVQNTIxVWJYNWVCdnFhcDRMc3J6aDVqWjZDMHg3RDR5cHlYSFc4d3ZhSGZQdGdKVTU5SXNWVVRVdmc4Ulg1QjVkeG0zalVRNjgyVm4xM3lfa3lhV1c2NUdoWmRBQ2hRWHJSMW55a1dJamthcUpmTzRKYTNB0gGHAUFVX3lxTE15aHJpeURHdEdlVEJBLTA1N3R4YUF2b3FKbnZRU25UT1FtS0FScWc4c1dFbE81eHduMHprWFMzNGx1clBmS2hMRzRJd0xLWVl3ZUdCRkliUkhJbHQxejNQcVF4dGtza1hVMDN3WEhZMG1OZURHd1ItVjJaTmJsZEFuYm80N0Jfaw?oc=5",
+      "title": "Storm Diane effect to bring more rain misery to UK before cold snap - The Mirror",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONmZMWmxkMTVQNTIxVWJYNWVCdnFhcDRMc3J6aDVqWjZDMHg3RDR5cHlYSFc4d3ZhSGZQdGdKVTU5SXNWVVRVdmc4Ulg1QjVkeG0zalVRNjgyVm4xM3lfa3lhV1c2NUdoWmRBQ2hRWHJSMW55a1dJamthcUpmTzRKYTNB0gGHAUFVX3lxTE15aHJpeURHdEdlVEJBLTA1N3R4YUF2b3FKbnZRU25UT1FtS0FScWc4c1dFbE81eHduMHprWFMzNGx1clBmS2hMRzRJd0xLWVl3ZUdCRkliUkhJbHQxejNQcVF4dGtza1hVMDN3WEhZMG1OZURHd1ItVjJaTmJsZEFuYm80N0Jfaw?oc=5",
+      "provider": "The Mirror",
+      "publishedAt": "2026-12-19T14:04:57.000Z",
+      "recordedAt": null,
+      "topic": "UK flooding storm",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwbnRBU2RLQkU1NGVKRW1MalhmTzZENVVyQlE2b0pXR0xLd2MwUXFSV1cyajk1aXdEVzczMFFMTGR3M2plVGhNRXFhWmpuRHZVYWV4X283Zy15YlRHLWxLaGRFUUc?oc=5",
+      "title": "El Niño Drives Warmer Winter Forecast Across Northern US - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwbnRBU2RLQkU1NGVKRW1MalhmTzZENVVyQlE2b0pXR0xLd2MwUXFSV1cyajk1aXdEVzczMFFMTGR3M2plVGhNRXFhWmpuRHZVYWV4X283Zy15YlRHLWxLaGRFUUc?oc=5",
+      "provider": "cwibc.co.id",
+      "publishedAt": "2026-12-19T14:02:07.000Z",
+      "recordedAt": null,
+      "topic": "polar vortex winter North America",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb1lxY0VYSVJrNExwRHpyYnZSbENYNTdYenRzT2psdXdYUjh5Nm9IQXZIdnhsZDd5UmZmci1CY20yQkIwNjU0OTR4VGJRcTF2MlZrZWR5dmxQMlFmTTU3Y29Nd20xR1Fxa2F3aUc1ZlB4TndVRWZIbW9YaDA4bF8wNGl4VjJCUXkySVA4LTZJLWJLUmZxellibEl0Szg1ZEVj?oc=5",
+      "title": "El Niño's grip on winter weather is tightening, forecasters say - USA Today",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb1lxY0VYSVJrNExwRHpyYnZSbENYNTdYenRzT2psdXdYUjh5Nm9IQXZIdnhsZDd5UmZmci1CY20yQkIwNjU0OTR4VGJRcTF2MlZrZWR5dmxQMlFmTTU3Y29Nd20xR1Fxa2F3aUc1ZlB4TndVRWZIbW9YaDA4bF8wNGl4VjJCUXkySVA4LTZJLWJLUmZxellibEl0Szg1ZEVj?oc=5",
+      "provider": "USA Today",
+      "publishedAt": "2026-12-19T13:16:00.000Z",
+      "recordedAt": null,
+      "topic": "polar vortex winter North America",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPd0I1dXZZVDN2VmpqNnB5TFA1ckhsTlNtOVk4aGtYSWVZZlZZdTNkS0NROXlRYmRITE5GLV9WUWlDcVJRQ0l1UmwyU3d2NmV2V3U4U0ZUT09vMExUcmpsY0l2SHc0VEQ0Q284ZzBGU1kybm5DNnBHXzFQUl9FVy10ZjRtSjdlUFpZdmJNVG5XRThJM2llZWNabTdCZXo4dkNhemdpOE5mYXlzSkdNUXp4SmZac1EzQk5jVXljTjFwUFJacXNjQkpuSnlrTVo5YXdGdnBzZ0RYaHp0aVBJdjZyMVVFaWVWUHAySEF5ajB1NVBJS0hNTFRQaWN2WmE5bWY3d2pWU0J1dU9OUU1LWHk4VUZZX0EwcTNCWlVjeDZNUE94d0VlTnJlSjB5SDJTcHVubG1pc2JWUXVZSnc?oc=5",
+      "title": "NOAA unveils new hurricane supercomputer forecast: A game changer in predicting storms - WJLA",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPd0I1dXZZVDN2VmpqNnB5TFA1ckhsTlNtOVk4aGtYSWVZZlZZdTNkS0NROXlRYmRITE5GLV9WUWlDcVJRQ0l1UmwyU3d2NmV2V3U4U0ZUT09vMExUcmpsY0l2SHc0VEQ0Q284ZzBGU1kybm5DNnBHXzFQUl9FVy10ZjRtSjdlUFpZdmJNVG5XRThJM2llZWNabTdCZXo4dkNhemdpOE5mYXlzSkdNUXp4SmZac1EzQk5jVXljTjFwUFJacXNjQkpuSnlrTVo5YXdGdnBzZ0RYaHp0aVBJdjZyMVVFaWVWUHAySEF5ajB1NVBJS0hNTFRQaWN2WmE5bWY3d2pWU0J1dU9OUU1LWHk4VUZZX0EwcTNCWlVjeDZNUE94d0VlTnJlSjB5SDJTcHVubG1pc2JWUXVZSnc?oc=5",
+      "provider": "WJLA",
+      "publishedAt": "2026-12-19T12:52:17.000Z",
+      "recordedAt": null,
+      "topic": "NOAA hurricane storm",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX3Z6Vi14b2kxMThIaGpScVpESGltX0JlM2xDbDVQdG56a0Z4SU12eUpMVk1OeEU4dU9hSmNVNV9hX2NIVjVBMHlTLWFwbFlPNDJucUVla183YjZSR3VobXVXeEtwcnpya1JCR19heFh1S0FpNnhtbjdtQnFaWnVuanFQeEZvM3FkMXlESFZXSFplZjVLQzdVclNGa2RENzZZMkY4bVJJU3VfMjZCa0Q5c1dsaWp1ZkpLdWRTeXcwUWk2YzQyZXl6Sw?oc=5",
+      "title": "NASA’s New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes - Universe Today",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX3Z6Vi14b2kxMThIaGpScVpESGltX0JlM2xDbDVQdG56a0Z4SU12eUpMVk1OeEU4dU9hSmNVNV9hX2NIVjVBMHlTLWFwbFlPNDJucUVla183YjZSR3VobXVXeEtwcnpya1JCR19heFh1S0FpNnhtbjdtQnFaWnVuanFQeEZvM3FkMXlESFZXSFplZjVLQzdVclNGa2RENzZZMkY4bVJJU3VfMjZCa0Q5c1dsaWp1ZkpLdWRTeXcwUWk2YzQyZXl6Sw?oc=5",
+      "provider": "Universe Today",
+      "publishedAt": "2026-12-19T12:41:00.000Z",
+      "recordedAt": null,
+      "topic": "NASA earth science weather",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5",
+      "title": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding - FOX Weather",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5",
+      "provider": "FOX Weather",
+      "publishedAt": "2026-12-19T12:27:00.000Z",
+      "recordedAt": null,
+      "topic": "US weather storm forecast",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SamYzblJ2SXRTNVlzc0JtR0FxNVRMd0V1ZnpKSHdBeXJJSURzYWtMUW0yOVNzM1Y1RkVscEctSGVYZ3d1RXZ1UTdOb0J3UGVzVmxXT2tCYVRIUHZrM0tJbzRyQnI?oc=5",
+      "title": "Seasonally cool end to week for northeast Oklahoma - News On 6",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SamYzblJ2SXRTNVlzc0JtR0FxNVRMd0V1ZnpKSHdBeXJJSURzYWtMUW0yOVNzM1Y1RkVscEctSGVYZ3d1RXZ1UTdOb0J3UGVzVmxXT2tCYVRIUHZrM0tJbzRyQnI?oc=5",
+      "provider": "News On 6",
+      "publishedAt": "2026-12-19T12:18:11.000Z",
+      "recordedAt": null,
+      "topic": "US weather storm forecast",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSzRDWEI1bS1WNmR5dExscE5oa0pZQ3RERTVwaFdLZ2lKMXhjWEktOGVTaVhBRVFKU09vd2Q3bXAxLUlxZWhsLWY0c2tkNmdXVk1OTG54dFRTMzhGQmV0VXNOS25lR21mbmFCbkNrMUxaa3IwNEgxMi1BcTczaGM1Q2Z6SVlCZ3h4TWV3SWQ2SWhQZEw3R3lOTkxDVGpETm9uSzdPNWYta1MyV0hIOE5VaGxjWjR0YlRGZnZiakdmMlA5RmhrTkxValBxVEVrWW1sYVNSUjZ3bnpJY3VPY1FZ?oc=5",
+      "title": "The planes that fly INTO hurricanes are getting a major upgrade - WINK News - Southwest Florida",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSzRDWEI1bS1WNmR5dExscE5oa0pZQ3RERTVwaFdLZ2lKMXhjWEktOGVTaVhBRVFKU09vd2Q3bXAxLUlxZWhsLWY0c2tkNmdXVk1OTG54dFRTMzhGQmV0VXNOS25lR21mbmFCbkNrMUxaa3IwNEgxMi1BcTczaGM1Q2Z6SVlCZ3h4TWV3SWQ2SWhQZEw3R3lOTkxDVGpETm9uSzdPNWYta1MyV0hIOE5VaGxjWjR0YlRGZnZiakdmMlA5RmhrTkxValBxVEVrWW1sYVNSUjZ3bnpJY3VPY1FZ?oc=5",
+      "provider": "WINK News - Southwest Florida",
+      "publishedAt": "2026-12-19T12:12:00.000Z",
+      "recordedAt": null,
+      "topic": "NOAA hurricane storm",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPOHdSVEwxTkhGd05EWnhzZHRhU1RreTRZVmgxc19zSlFhNXZ3cXJDTExVd3pwZk0zc3FQbVNnSU5VQWtuV1ltbHNQamptb2kwVVd3YXhVcG9tSWFYYWRDM0pPVlpwSE5sS19tcTFvUDhzTHBSbEdRRUJuSXhHVFpHbGNmZUdBT0JhekVFMDN3dndXSnlfcUoxRVNCZmxZLWFGTkVxbk5OYndRSHVoM3lEUVE4dTRTUVg2UHZkdUlGOERJQnBuSEZCQ3FXcjd0R2FtWXdUUXN1UnVaTFU4aWY4dUNrLUlPTjN0b1B2M2s4OGVHRE9VRXprRXl3NzVDMWd2SVpjSEFlX2ZPQjlsci1qWTVlNUtHWHV3QlAyZjNxaUVtNVljSF95VtIBrgJBVV95cUxPSUlhckdtNVpEVEIybkp1dEU1bXNtQWE1dHM3TzE1ZDRETzdtN19yUlNQVFFiOXlWaDBodWFxTFVCTE93N1ZtOWNvX3psbFBJdlNVUGN5VGoyenBONWEzaTRjcGlNTkNtaXBiQkl2Q1hZOHFsaFE5bk9JNUI3aWM1cDN1dWpudThycEJhampHcHBzQ0hsU2Q4Z2lFQUt2LW1FcFdER2R0R0Ytcnl4YUdCdVJtcnBvaFEyWkRiNE9qdU5rX3ZZaG9feklqY1BtYWVVektPOVBvaUdNVTE0VHYyWEVWYk9GdVNoWjBjbVdsVW9KWDZQSXBUQnk0ZHVKSjhYeUJVQ0ZOTG9PTnJ5SDd5YTJnVmItMzRLbXlKemhZN1plNU4xb1lOV1VDaWhOQQ?oc=5",
+      "title": "Was there an earthquake in Los Angeles just now? 3.6-magnitude quake hits near Simi Valley, shaking San Fe - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPOHdSVEwxTkhGd05EWnhzZHRhU1RreTRZVmgxc19zSlFhNXZ3cXJDTExVd3pwZk0zc3FQbVNnSU5VQWtuV1ltbHNQamptb2kwVVd3YXhVcG9tSWFYYWRDM0pPVlpwSE5sS19tcTFvUDhzTHBSbEdRRUJuSXhHVFpHbGNmZUdBT0JhekVFMDN3dndXSnlfcUoxRVNCZmxZLWFGTkVxbk5OYndRSHVoM3lEUVE4dTRTUVg2UHZkdUlGOERJQnBuSEZCQ3FXcjd0R2FtWXdUUXN1UnVaTFU4aWY4dUNrLUlPTjN0b1B2M2s4OGVHRE9VRXprRXl3NzVDMWd2SVpjSEFlX2ZPQjlsci1qWTVlNUtHWHV3QlAyZjNxaUVtNVljSF95VtIBrgJBVV95cUxPSUlhckdtNVpEVEIybkp1dEU1bXNtQWE1dHM3TzE1ZDRETzdtN19yUlNQVFFiOXlWaDBodWFxTFVCTE93N1ZtOWNvX3psbFBJdlNVUGN5VGoyenBONWEzaTRjcGlNTkNtaXBiQkl2Q1hZOHFsaFE5bk9JNUI3aWM1cDN1dWpudThycEJhampHcHBzQ0hsU2Q4Z2lFQUt2LW1FcFdER2R0R0Ytcnl4YUdCdVJtcnBvaFEyWkRiNE9qdU5rX3ZZaG9feklqY1BtYWVVektPOVBvaUdNVTE0VHYyWEVWYk9GdVNoWjBjbVdsVW9KWDZQSXBUQnk0ZHVKSjhYeUJVQ0ZOTG9PTnJ5SDd5YTJnVmItMzRLbXlKemhZN1plNU4xb1lOV1VDaWhOQQ?oc=5",
+      "provider": "The Economic Times",
+      "publishedAt": "2026-12-19T12:10:12.000Z",
+      "recordedAt": null,
+      "topic": "USGS earthquake tsunami",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZzR2azFXUWltOEE2U1pJczhaWkxRSkgtdEoyWkF6X2EwOGFFd194ZkRRcFNxTEFocVBTRDNaR0xELTdkZGNveUxIOFlhWUFPRmUzRFI5bE5rb0hNYVhGTGpPRFlGdHFqY00xUjVOdXY4czJVaTZsLVdTaU1zb3ZyNEVRT0RtdGIxNXpOQVRJVzR3ZHZnWXpJWDdTem1TbTdqdXluNG5tSzdEU3dEN0RJN082am5NcFF4UXVydks2Z2l6UWhmNmpXNV90MDVHMm5xdDEyaW9faw?oc=5",
       "title": "Prairie storms, record rainfall and destructive tornadoes among Canada's top weather stories of 2026 - DiscoverHumboldt",
@@ -11,6 +203,30 @@
       "publishedAt": "2026-12-19T12:02:16.000Z",
       "recordedAt": null,
       "topic": "Canada severe weather",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc1JuckgzR2FkNmttUXpKblhRTDRCblptemxTTWt3Q25qS2xYN05DUFQ2TmF2ci1vazBaS0pUQlExSnZKMW5wREphak1HN2hRQktsR0dVQVdTWDN4RjI0ZWdKTGZFd0VDUm5rR29hQlc4OUpjWU5scTRlWHJpZ1E5VTh5OFJRYzJLLU1kVi1HenVtaVBPQ1ZHeDZzTzE0YWxLRmttaE1la1VoZjRIeXE0UmxGYy1PRlFiUGlFc29hb3lSRWI4T05Z?oc=5",
+      "title": "Why is winter colder when Earth is closest to the sun? The answer is in its 23.5-degree tilt - Earth.com",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQc1JuckgzR2FkNmttUXpKblhRTDRCblptemxTTWt3Q25qS2xYN05DUFQ2TmF2ci1vazBaS0pUQlExSnZKMW5wREphak1HN2hRQktsR0dVQVdTWDN4RjI0ZWdKTGZFd0VDUm5rR29hQlc4OUpjWU5scTRlWHJpZ1E5VTh5OFJRYzJLLU1kVi1HenVtaVBPQ1ZHeDZzTzE0YWxLRmttaE1la1VoZjRIeXE0UmxGYy1PRlFiUGlFc29hb3lSRWI4T05Z?oc=5",
+      "provider": "Earth.com",
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "recordedAt": null,
+      "topic": "NASA earth science weather",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CNkpRRHlsSENSTHZia05oNGQtaGx5SlZ4cG03OHNHZDRtanZrY2xxT2IwOWpDVkVrbVh1bkhtVUYyYldWTzBGakFhdVdPci1HRmt1RXJqSkoxWmtFd3Bz?oc=5",
+      "title": "Snow Before You Go: Ski Resort Snow Forecast - On The Snow",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CNkpRRHlsSENSTHZia05oNGQtaGx5SlZ4cG03OHNHZDRtanZrY2xxT2IwOWpDVkVrbVh1bkhtVUYyYldWTzBGakFhdVdPci1HRmt1RXJqSkoxWmtFd3Bz?oc=5",
+      "provider": "On The Snow",
+      "publishedAt": "2026-12-19T11:43:22.000Z",
+      "recordedAt": null,
+      "topic": "US weather storm forecast",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -28,13 +244,25 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb1lxY0VYSVJrNExwRHpyYnZSbENYNTdYenRzT2psdXdYUjh5Nm9IQXZIdnhsZDd5UmZmci1CY20yQkIwNjU0OTR4VGJRcTF2MlZrZWR5dmxQMlFmTTU3Y29Nd20xR1Fxa2F3aUc1ZlB4TndVRWZIbW9YaDA4bF8wNGl4VjJCUXkySVA4LTZJLWJLUmZxellibEl0Szg1ZEVj?oc=5",
-      "title": "El Niño's grip on winter weather is tightening, forecasters say - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb1lxY0VYSVJrNExwRHpyYnZSbENYNTdYenRzT2psdXdYUjh5Nm9IQXZIdnhsZDd5UmZmci1CY20yQkIwNjU0OTR4VGJRcTF2MlZrZWR5dmxQMlFmTTU3Y29Nd20xR1Fxa2F3aUc1ZlB4TndVRWZIbW9YaDA4bF8wNGl4VjJCUXkySVA4LTZJLWJLUmZxellibEl0Szg1ZEVj?oc=5",
-      "provider": "USA Today",
-      "publishedAt": "2026-12-19T11:02:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkcwTG9mdWVqVTBvSVBJVTdJd19xYkNpWFBGVXg1b1VXYmFPR3hMVVkySWFSaGxwa3daT05VT2dveTZpazhuS1hlbmFSWGZNLVkwek1ERWMxNWJwWXdYNXpIRnhOZy04aWRuTldyVlluU1hOaEt2STFxQzM4YzR1a3JpZHlrYUlpQVR2TzBfb3hmZ2lNTVJlZ3k4Z0FrQWRXQzM4QkRrRHlZaVQxSmlGRg?oc=5",
+      "title": "Earthquake Today: Magnitude 3.6 Quake Near Simi Valley, California, Felt Across Los Angeles Area - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkcwTG9mdWVqVTBvSVBJVTdJd19xYkNpWFBGVXg1b1VXYmFPR3hMVVkySWFSaGxwa3daT05VT2dveTZpazhuS1hlbmFSWGZNLVkwek1ERWMxNWJwWXdYNXpIRnhOZy04aWRuTldyVlluU1hOaEt2STFxQzM4YzR1a3JpZHlrYUlpQVR2TzBfb3hmZ2lNTVJlZ3k4Z0FrQWRXQzM4QkRrRHlZaVQxSmlGRg?oc=5",
+      "provider": "Around Prague",
+      "publishedAt": "2026-12-19T11:16:44.000Z",
       "recordedAt": null,
-      "topic": "polar vortex winter North America",
+      "topic": "USGS earthquake tsunami",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZndMb1Q5S1FkVDZacnRkU0dFNExSSU5tVWFJb29tSy0wa3QtUU1tQ1JDOVJ2WUg1LU5yLXRfbVRHbmFJT2VOMXFnNnF0S3prUzlFbFVJQzBzVWpNeWpEUGNnY1JEa3ZvbDM2ajAzNjY2S3hnazZRQzZfTjFEV1JpbnY5RFdhMmdPdVRQaEFsY3hyMG13cGw0MGZZaUhlYVJDWnR4OURxMzF2aHZzczJucDhSSXZ0UQ?oc=5",
+      "title": "Was that an earthquake just now? A 3.6 near Simi Valley shook the San Fernando Valley at 2:34 a.m. - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZndMb1Q5S1FkVDZacnRkU0dFNExSSU5tVWFJb29tSy0wa3QtUU1tQ1JDOVJ2WUg1LU5yLXRfbVRHbmFJT2VOMXFnNnF0S3prUzlFbFVJQzBzVWpNeWpEUGNnY1JEa3ZvbDM2ajAzNjY2S3hnazZRQzZfTjFEV1JpbnY5RFdhMmdPdVRQaEFsY3hyMG13cGw0MGZZaUhlYVJDWnR4OURxMzF2aHZzczJucDhSSXZ0UQ?oc=5",
+      "provider": "Nacionale",
+      "publishedAt": "2026-12-19T11:01:10.000Z",
+      "recordedAt": null,
+      "topic": "USGS earthquake tsunami",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -64,37 +292,13 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3JEV2VkajFwT1RNbWoxemdLN0t4TlgzcXpZQ0V3WTQyc29DbkNhWjU5SXNPNVo4S2pxSENVVWM0Uk9rR1hoZFpYeGpkaDZQckZ6bTN6MENadDZHRHRscmJSX1lpckF6ek1vekQwVlp6SkJ1N1pKOFBELXVOZ1dvU0Z2UTZOSnBGMkUyR1ZTQV9mYzViNkI0b1I2M2TSAaIBQVVfeXFMTWd6MVN3d2g1VUtBZmlIMTFaRnp5OGxTRzE0Z092OGRXcV9BWXZ5U21tRmkzd1ItUmtIV0hGREFuX2tMVENzNS1QWm9YSEpCVWVWUW5Pc1dvUWtmejNkNWx3MS1BTDh0VGpVZ2hGc3ZETjZhYzhkajNDRndwbXdxZTN3Z0hLSXhhLV9keFpPNWdRUFl4OWhoVGNRbDNyNGJDN1p3?oc=5",
-      "title": "El Nino reaches record strength, will continue to bring impacts well into 2027: Report - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3JEV2VkajFwT1RNbWoxemdLN0t4TlgzcXpZQ0V3WTQyc29DbkNhWjU5SXNPNVo4S2pxSENVVWM0Uk9rR1hoZFpYeGpkaDZQckZ6bTN6MENadDZHRHRscmJSX1lpckF6ek1vekQwVlp6SkJ1N1pKOFBELXVOZ1dvU0Z2UTZOSnBGMkUyR1ZTQV9mYzViNkI0b1I2M2TSAaIBQVVfeXFMTWd6MVN3d2g1VUtBZmlIMTFaRnp5OGxTRzE0Z092OGRXcV9BWXZ5U21tRmkzd1ItUmtIV0hGREFuX2tMVENzNS1QWm9YSEpCVWVWUW5Pc1dvUWtmejNkNWx3MS1BTDh0VGpVZ2hGc3ZETjZhYzhkajNDRndwbXdxZTN3Z0hLSXhhLV9keFpPNWdRUFl4OWhoVGNRbDNyNGJDN1p3?oc=5",
-      "provider": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-19T09:28:06.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UcFZhWl96dTZCS1owbjk1RTNKYmp5TUFSeUZBRWd0MW84NUVMQzlTb3FXRFExM2psWkVFVWpvR0ZhQkJhVUx6WXF2M3RoRDRSbko2NVMzSUJ4X3M3RE5V?oc=5",
+      "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UcFZhWl96dTZCS1owbjk1RTNKYmp5TUFSeUZBRWd0MW84NUVMQzlTb3FXRFExM2psWkVFVWpvR0ZhQkJhVUx6WXF2M3RoRDRSbko2NVMzSUJ4X3M3RE5V?oc=5",
+      "provider": "BBC",
+      "publishedAt": "2026-12-19T09:38:37.000Z",
       "recordedAt": null,
-      "topic": "NOAA hurricane storm",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQV9YZnZZMmRYcGc1Q3h3MDFSQUpteDc3VzR6Y3dCTkxCMU9sZ29sUWRaY3NzMkJzbUV1ZGpXM3czakk5bGxhY09HcGNGLUlLUDFGTVNDWHh6UHVkZ05sNTlTV0Uzc3FaREo5ZDFtZXZLNk1OZU0tX3ItR2tncGttSF9Sd1g0eXUwM2g4TGhxaUVnb3VPb2tGQ0NXLVk1ZkHSAaQBQVVfeXFMTXNsTTJuMVFtdFNWV2RDZlFoSkt1OVNhV1Z4SHFjNUpMYUE0a3VXSDk2d0lqUjhhTnllZjZIRk1BaE0zbVFJT0NNa0M3RTRCREd0Wkd5N3RLeFhsSWJ3YUhUVmE2cU5pdXNNNEE4eTV6ekJ5SzN0ZlFyOVNFWlZvdkh0ck5XT2JySEd5UzVZbWpSY28tWGpFSTYwTXNmLVZrLWhrdC0?oc=5",
-      "title": "Hawaii braces for Hurricane Lowell amid risk of dangerous winds, flash floods - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQV9YZnZZMmRYcGc1Q3h3MDFSQUpteDc3VzR6Y3dCTkxCMU9sZ29sUWRaY3NzMkJzbUV1ZGpXM3czakk5bGxhY09HcGNGLUlLUDFGTVNDWHh6UHVkZ05sNTlTV0Uzc3FaREo5ZDFtZXZLNk1OZU0tX3ItR2tncGttSF9Sd1g0eXUwM2g4TGhxaUVnb3VPb2tGQ0NXLVk1ZkHSAaQBQVVfeXFMTXNsTTJuMVFtdFNWV2RDZlFoSkt1OVNhV1Z4SHFjNUpMYUE0a3VXSDk2d0lqUjhhTnllZjZIRk1BaE0zbVFJT0NNa0M3RTRCREd0Wkd5N3RLeFhsSWJ3YUhUVmE2cU5pdXNNNEE4eTV6ekJ5SzN0ZlFyOVNFWlZvdkh0ck5XT2JySEd5UzVZbWpSY28tWGpFSTYwTXNmLVZrLWhrdC0?oc=5",
-      "provider": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-19T08:26:46.000Z",
-      "recordedAt": null,
-      "topic": "NOAA hurricane storm",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VMTllSE9xTFhyZ0VqZXhjamh2QThHbjlxa1h5ZHpJMFVNb0ZUT2pFeDRzUWxzcWFuN1pBejlTVm1GbHh2TnVCT3lqWUJ1aEJ4U0RDdEVyRHl3TFhEVlVEcTkxN2FRR1c2SlhUUDhzV3NhNVlXWnc?oc=5",
-      "title": "Winter Storm Brings Heavy Snow and Flooding to Pacific Northwest - BeritaJejaring.co.id",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VMTllSE9xTFhyZ0VqZXhjamh2QThHbjlxa1h5ZHpJMFVNb0ZUT2pFeDRzUWxzcWFuN1pBejlTVm1GbHh2TnVCT3lqWUJ1aEJ4U0RDdEVyRHl3TFhEVlVEcTkxN2FRR1c2SlhUUDhzV3NhNVlXWnc?oc=5",
-      "provider": "BeritaJejaring.co.id",
-      "publishedAt": "2026-12-19T08:19:25.000Z",
-      "recordedAt": null,
-      "topic": "California snowstorm Sierra Nevada",
+      "topic": "UK flooding storm",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -124,6 +328,18 @@
       "license": "Source link only; permission required for footage"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE5qTjNubERTdHVBSWNjc0JST3doQy1iMDVsOUc5c2NXYWdCaFdlWldEZl9xVWJpcUs1VGYyajQwN1ViVTNMU1NrME9pNFVVMUVlel91enBUbXRXTGg1dEt5a2FFelJBSldRMTg1TW9HVjB1SnZsVDdMZTNFY2RCaXpkdVFnX2hTd3FZ?oc=5",
+      "title": "Magnitude 5.6 earthquake rattles Northern California: Some injuries reported, thousands lose power - KCRA",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaE5qTjNubERTdHVBSWNjc0JST3doQy1iMDVsOUc5c2NXYWdCaFdlWldEZl9xVWJpcUs1VGYyajQwN1ViVTNMU1NrME9pNFVVMUVlel91enBUbXRXTGg1dEt5a2FFelJBSldRMTg1TW9HVjB1SnZsVDdMZTNFY2RCaXpkdVFnX2hTd3FZ?oc=5",
+      "provider": "KCRA",
+      "publishedAt": "2026-12-19T04:04:57.000Z",
+      "recordedAt": null,
+      "topic": "USGS earthquake tsunami",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb19pNThvY080RU1zcnc0YXRpUWlpdW1oNkVxQVJCaW1aV0FRWVpjT0MxYU9zcEQwVHU5VjBwWllWRW1oRXpsZm8xamNXTGdEZXpTMjhmTFRrYVFpRGYzc1dobHJGVXF1UkR5bWFaX0J6aHB2WHVqTHEwMVl4dm9RUVBCMUJKZTUtZWNJVkdlMjlqUENrR2t6WEI3N3czWFVpdXJuTlJuWFZJczJLNnRUUk11TkhLbDZGbjEyMTdiSWJ0OEc3?oc=5",
       "title": "Stretch of Highway 400 closed due to jackknifed transport truck, severe weather - AuroraToday.ca",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb19pNThvY080RU1zcnc0YXRpUWlpdW1oNkVxQVJCaW1aV0FRWVpjT0MxYU9zcEQwVHU5VjBwWllWRW1oRXpsZm8xamNXTGdEZXpTMjhmTFRrYVFpRGYzc1dobHJGVXF1UkR5bWFaX0J6aHB2WHVqTHEwMVl4dm9RUVBCMUJKZTUtZWNJVkdlMjlqUENrR2t6WEI3N3czWFVpdXJuTlJuWFZJczJLNnRUUk11TkhLbDZGbjEyMTdiSWJ0OEc3?oc=5",
@@ -131,18 +347,6 @@
       "publishedAt": "2026-12-19T03:00:58.000Z",
       "recordedAt": null,
       "topic": "Canada severe weather",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NMC1vaHF6bzNMaWRMVXJVMzBLWmN2ai1tcVVfUDVORjNSQXFNSXF5c2VzZ1JadFVpc2d6QU1QV0lpOXprTUJEYmJmOTdscmRoQmVkTWZoWEtxOUIzRkxja1luNFFWRkMzZ3BEMXgtMjhUZWFpWVkzd0kyZ9IBgAFBVV95cUxOWUlqWFp5X2otVDRzc0M3di1QRC1jV1BwaXBxeERwMzlobDF5OFVUNjlpVWQ0YVhzQjl6VzJqZHNrVHRiWXRzRDdTMC0wVm1GOG4wOWNaaF9WU2s2YlRlMElqTnFWNDNkNVFUWFM2V0ZMN3I4a25OelFndHdPNm44cw?oc=5",
-      "title": "AccuWeather Forecast: Chilly nights, high surf along coast through weekend - ABC7 Bay Area",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NMC1vaHF6bzNMaWRMVXJVMzBLWmN2ai1tcVVfUDVORjNSQXFNSXF5c2VzZ1JadFVpc2d6QU1QV0lpOXprTUJEYmJmOTdscmRoQmVkTWZoWEtxOUIzRkxja1luNFFWRkMzZ3BEMXgtMjhUZWFpWVkzd0kyZ9IBgAFBVV95cUxOWUlqWFp5X2otVDRzc0M3di1QRC1jV1BwaXBxeERwMzlobDF5OFVUNjlpVWQ0YVhzQjl6VzJqZHNrVHRiWXRzRDdTMC0wVm1GOG4wOWNaaF9WU2s2YlRlMElqTnFWNDNkNVFUWFM2V0ZMN3I4a25OelFndHdPNm44cw?oc=5",
-      "provider": "ABC7 Bay Area",
-      "publishedAt": "2026-12-19T02:44:46.000Z",
-      "recordedAt": null,
-      "topic": "California atmospheric river flooding",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -160,13 +364,13 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5",
-      "title": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding - FOX Weather",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3FPay1RWmZEcms0RUpPcFFIVW9mMXF5cTE4a0ZVQ0RGR1oxZEYzZnJIdFR2V3lGQXdjQTk0N0lucGFPOEV6Ym1TZThoN1IzbFJUbWc1bzZSTGVOd2RMZjVUMFZ1MExnWkhDM2NzRDloeENhaHVMczktTWxNbWFwclFFcENwVlQxc1NKU0V0QUQ0YVJ6RW5ORE5iZ2dFTVZLa2hXZlpR0gGrAUFVX3lxTFBUWXpFYXNtd1JBNFNPWld4dlR6SGhTYlRFU3d6YndwUHVyNW9aR0doU1RsZ1ROUVlxZ0hnS09SbWhfOV8zS3B5S2hjb2g4Um9ZSS1nS0FFSWE3bXlOdjRiNzdRcWZhd0MtRmxhUWtBb0ktZU9GUFV3MGNySmZ4UURrVHZUVnpfRDBONHhWRG85SE9Gc0tVeXQycVA3TjluU1FuZjRVTml2MTdGYw?oc=5",
-      "provider": "FOX Weather",
-      "publishedAt": "2026-12-19T01:12:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0JSb001X01hQzZkNDlKMnNZUFZuemlUR3BMM1NXWU1uc0Q5ZUVGUnRPVkhlZkQ1Sk9zOWpoMU96WWhaQUFZeXY4T1VGUWxXWWd3OUY3VnJ5TUliVHIzcno5WWNvY3ZZSE1fSHgySmI0OUtyd1p1ZTNlR0RaZ3VYaFRnLTM0MW5mVk5na0NTeGlDcFp3a3lPTC1CYnUzTU5wZHRRNHEzMk5UZ9IBrwFBVV95cUxNWDJuekpzOHh1ZlNjaGxRQnRTc2laNExERlFGYzl2YnlRdWhORXd3R0NNMHk4OWczM2xJbW00cHdQczJrbjh3ZnExcWJNSmJmbG56bFVpNFRWMHhrWDRpT3pJUkNDclgwSEw0UE53RVV2ZTkzaE1tNkdBQ25jVzU2dmFlYURidEEzSXFRX2loOGhoZWpYbHdZdWlTWkpOUjZieXRyM2NfenRCcl8zUzlF?oc=5",
+      "title": "2 earthquakes, aftershocks shake Los Angeles area; no immediate reports of injuries - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0JSb001X01hQzZkNDlKMnNZUFZuemlUR3BMM1NXWU1uc0Q5ZUVGUnRPVkhlZkQ1Sk9zOWpoMU96WWhaQUFZeXY4T1VGUWxXWWd3OUY3VnJ5TUliVHIzcno5WWNvY3ZZSE1fSHgySmI0OUtyd1p1ZTNlR0RaZ3VYaFRnLTM0MW5mVk5na0NTeGlDcFp3a3lPTC1CYnUzTU5wZHRRNHEzMk5UZ9IBrwFBVV95cUxNWDJuekpzOHh1ZlNjaGxRQnRTc2laNExERlFGYzl2YnlRdWhORXd3R0NNMHk4OWczM2xJbW00cHdQczJrbjh3ZnExcWJNSmJmbG56bFVpNFRWMHhrWDRpT3pJUkNDclgwSEw0UE53RVV2ZTkzaE1tNkdBQ25jVzU2dmFlYURidEEzSXFRX2loOGhoZWpYbHdZdWlTWkpOUjZieXRyM2NfenRCcl8zUzlF?oc=5",
+      "provider": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-19T01:26:55.000Z",
       "recordedAt": null,
-      "topic": "US weather storm forecast",
+      "topic": "USGS earthquake tsunami",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -227,30 +431,6 @@
       "publishedAt": "2026-12-18T23:32:44.000Z",
       "recordedAt": null,
       "topic": "California coastal waves storm",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVTUhOVHF4SzRvRHlBSHRiOFN3VXRiVG1GQ2VhUzhZUk5YaTZUQ3pnVGZWbnhDNHNlWWV0RUxJamJEbzl1TFRObTJZdTNOSEstQVdxallFaUhMX1hmMGVhSkNReVdCQ2lNanowY1BOYnh6OGRQbG5wTw?oc=5",
-      "title": "Christmas week storm could snarl holiday travel for millions - The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVTUhOVHF4SzRvRHlBSHRiOFN3VXRiVG1GQ2VhUzhZUk5YaTZUQ3pnVGZWbnhDNHNlWWV0RUxJamJEbzl1TFRObTJZdTNOSEstQVdxallFaUhMX1hmMGVhSkNReVdCQ2lNanowY1BOYnh6OGRQbG5wTw?oc=5",
-      "provider": "The Weather Channel",
-      "publishedAt": "2026-12-18T22:49:00.000Z",
-      "recordedAt": null,
-      "topic": "US weather storm forecast",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CNkpRRHlsSENSTHZia05oNGQtaGx5SlZ4cG03OHNHZDRtanZrY2xxT2IwOWpDVkVrbVh1bkhtVUYyYldWTzBGakFhdVdPci1HRmt1RXJqSkoxWmtFd3Bz?oc=5",
-      "title": "Snow Before You Go: Ski Resort Snow Forecast - On The Snow",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CNkpRRHlsSENSTHZia05oNGQtaGx5SlZ4cG03OHNHZDRtanZrY2xxT2IwOWpDVkVrbVh1bkhtVUYyYldWTzBGakFhdVdPci1HRmt1RXJqSkoxWmtFd3Bz?oc=5",
-      "provider": "On The Snow",
-      "publishedAt": "2026-12-18T22:27:51.000Z",
-      "recordedAt": null,
-      "topic": "US weather storm forecast",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -335,30 +515,6 @@
       "publishedAt": "2026-12-18T21:44:24.000Z",
       "recordedAt": null,
       "topic": "California coastal waves storm",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2trQlN2cGxNb0l6TnF3TFk4NUpvbThueEMzaHJOa05LTkZ4THFzRHoyaFN1SXdFVzIzeVNuNmJzeXBlaWpVSGNHdEFicURwcHR0SjVLMjZoTWRlUl95RnJhRFJRbTVub0dRbkx4cHFtSk5iQV9yX3BwcmJBRWlVNmw2SEp3bzEya1c5Y1NlYw?oc=5",
-      "title": "White Christmas forecast could hinge on a holiday week storm - The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2trQlN2cGxNb0l6TnF3TFk4NUpvbThueEMzaHJOa05LTkZ4THFzRHoyaFN1SXdFVzIzeVNuNmJzeXBlaWpVSGNHdEFicURwcHR0SjVLMjZoTWRlUl95RnJhRFJRbTVub0dRbkx4cHFtSk5iQV9yX3BwcmJBRWlVNmw2SEp3bzEya1c5Y1NlYw?oc=5",
-      "provider": "The Weather Channel",
-      "publishedAt": "2026-12-18T21:38:00.000Z",
-      "recordedAt": null,
-      "topic": "US weather storm forecast",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRWVfMFlBRXEzb0hBcXBFWEtCLUg5QlZqdEVyNWpLb2xTMWNQQWg2YjJhRDZoX3dPVF85OE1zSzd3aWhQVXdocnpTdUVCR2NVdlBVNVAxcjNMNDJ2dGozUXAxNFdrNnphVmFET1Z6eVpSQzNoOUZvMGNjZjdzNzJLUWplWWtBbGhVd1N5YUx3WjBWUXdERHVUNmNJZWIzbUhMQ1hURWJGZFVtVmU1dFJUdE9ZOA?oc=5",
-      "title": "DC-area forecast: A chill through the weekend, then warmer with rain likely heading into Christmas Eve - Capital Weather",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRWVfMFlBRXEzb0hBcXBFWEtCLUg5QlZqdEVyNWpLb2xTMWNQQWg2YjJhRDZoX3dPVF85OE1zSzd3aWhQVXdocnpTdUVCR2NVdlBVNVAxcjNMNDJ2dGozUXAxNFdrNnphVmFET1Z6eVpSQzNoOUZvMGNjZjdzNzJLUWplWWtBbGhVd1N5YUx3WjBWUXdERHVUNmNJZWIzbUhMQ1hURWJGZFVtVmU1dFJUdE9ZOA?oc=5",
-      "provider": "Capital Weather",
-      "publishedAt": "2026-12-18T21:34:51.000Z",
-      "recordedAt": null,
-      "topic": "US weather storm forecast",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -544,6 +700,18 @@
       "license": "Source link only; permission required for footage"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTE5SNHNsNUVoQmxWcEl4X2FQZmZtZGZVVjduMnRTZFV0YWJKMHZ2aFpYWjBSS2cwVXBUX1BHZFJQdG1rQ21oVjY1cGFMaTZSSlI3WU84eFl4TDFZUHJxLVhRZUotQlN6bVNULWtnd1JWYmxxZGhQRTRkWWFtbl9JWU5IRFdOcWlXd2ZkdjZZdWxfZUwwTFRR0gGcAUFVX3lxTE9ZQkJ2eVZiR1pCX1AxdGQwMVU3RDROM0ZjY3N1Wkp1ODZRaVhIWGxReWE4WGpVcVBaWjJLOWRIMmNERHByTGt4T3VHdWNBS3hzZ1N1NE5UU2dIS1o3TTZ1ZzN5WFF1VUh5ek5wR2l0NW9IN3hwaW50Vkk5elMwdmpwUXcxUzlGN0hQdmkzNEUzT29xWHpFOURjYlpoQQ?oc=5",
+      "title": "Nearly 80 million people on alert as severe storms expected to hit the East Coast - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTE5SNHNsNUVoQmxWcEl4X2FQZmZtZGZVVjduMnRTZFV0YWJKMHZ2aFpYWjBSS2cwVXBUX1BHZFJQdG1rQ21oVjY1cGFMaTZSSlI3WU84eFl4TDFZUHJxLVhRZUotQlN6bVNULWtnd1JWYmxxZGhQRTRkWWFtbl9JWU5IRFdOcWlXd2ZkdjZZdWxfZUwwTFRR0gGcAUFVX3lxTE9ZQkJ2eVZiR1pCX1AxdGQwMVU3RDROM0ZjY3N1Wkp1ODZRaVhIWGxReWE4WGpVcVBaWjJLOWRIMmNERHByTGt4T3VHdWNBS3hzZ1N1NE5UU2dIS1o3TTZ1ZzN5WFF1VUh5ek5wR2l0NW9IN3hwaW50Vkk5elMwdmpwUXcxUzlGN0hQdmkzNEUzT29xWHpFOURjYlpoQQ?oc=5",
+      "provider": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-18T18:01:48.000Z",
+      "recordedAt": null,
+      "topic": "US weather storm forecast",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSFgxZ1NOVVFrcElMcHQ0V3pqa0JVWWFRUHprbUMtMlN5c2hjRmdPaHNLdmVsVzVRWWZTeWdKWVJpVGRDVHZFajluemluQng4VnI3cnlQQmhMUTF5RlhySmNmbDA2d3g5czcySHZBZ2pFZUxpRlpURnJkYU82T1dhbHlqMWU5YWFZcXZkLV96NmdUVjNlY25YeXgxYlBucW4zYzJFTi1lRWJjWjRPQnBsMU1ZU1MxTWxXb1RFMkctQ2hCMXBMX3Q1b3V0S0lfRlhSaUFKMmVLS2JNWmtpeWRGcFl3dVkwYkZmZkxzRmUwU0RoRFE?oc=5",
       "title": "National Weather Service warns of 'increasing risk' for flooding, landslides - newportnewstimes.com",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSFgxZ1NOVVFrcElMcHQ0V3pqa0JVWWFRUHprbUMtMlN5c2hjRmdPaHNLdmVsVzVRWWZTeWdKWVJpVGRDVHZFajluemluQng4VnI3cnlQQmhMUTF5RlhySmNmbDA2d3g5czcySHZBZ2pFZUxpRlpURnJkYU82T1dhbHlqMWU5YWFZcXZkLV96NmdUVjNlY25YeXgxYlBucW4zYzJFTi1lRWJjWjRPQnBsMU1ZU1MxTWxXb1RFMkctQ2hCMXBMX3Q1b3V0S0lfRlhSaUFKMmVLS2JNWmtpeWRGcFl3dVkwYkZmZkxzRmUwU0RoRFE?oc=5",
@@ -587,6 +755,18 @@
       "publishedAt": "2026-12-18T17:44:06.000Z",
       "recordedAt": null,
       "topic": "USGS earthquake tsunami",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQV9YZnZZMmRYcGc1Q3h3MDFSQUpteDc3VzR6Y3dCTkxCMU9sZ29sUWRaY3NzMkJzbUV1ZGpXM3czakk5bGxhY09HcGNGLUlLUDFGTVNDWHh6UHVkZ05sNTlTV0Uzc3FaREo5ZDFtZXZLNk1OZU0tX3ItR2tncGttSF9Sd1g0eXUwM2g4TGhxaUVnb3VPb2tGQ0NXLVk1ZkHSAaQBQVVfeXFMTXNsTTJuMVFtdFNWV2RDZlFoSkt1OVNhV1Z4SHFjNUpMYUE0a3VXSDk2d0lqUjhhTnllZjZIRk1BaE0zbVFJT0NNa0M3RTRCREd0Wkd5N3RLeFhsSWJ3YUhUVmE2cU5pdXNNNEE4eTV6ekJ5SzN0ZlFyOVNFWlZvdkh0ck5XT2JySEd5UzVZbWpSY28tWGpFSTYwTXNmLVZrLWhrdC0?oc=5",
+      "title": "Hawaii braces for Hurricane Lowell amid risk of dangerous winds, flash floods - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQV9YZnZZMmRYcGc1Q3h3MDFSQUpteDc3VzR6Y3dCTkxCMU9sZ29sUWRaY3NzMkJzbUV1ZGpXM3czakk5bGxhY09HcGNGLUlLUDFGTVNDWHh6UHVkZ05sNTlTV0Uzc3FaREo5ZDFtZXZLNk1OZU0tX3ItR2tncGttSF9Sd1g0eXUwM2g4TGhxaUVnb3VPb2tGQ0NXLVk1ZkHSAaQBQVVfeXFMTXNsTTJuMVFtdFNWV2RDZlFoSkt1OVNhV1Z4SHFjNUpMYUE0a3VXSDk2d0lqUjhhTnllZjZIRk1BaE0zbVFJT0NNa0M3RTRCREd0Wkd5N3RLeFhsSWJ3YUhUVmE2cU5pdXNNNEE4eTV6ekJ5SzN0ZlFyOVNFWlZvdkh0ck5XT2JySEd5UzVZbWpSY28tWGpFSTYwTXNmLVZrLWhrdC0?oc=5",
+      "provider": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-18T17:31:48.000Z",
+      "recordedAt": null,
+      "topic": "NOAA hurricane storm",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -652,6 +832,18 @@
       "license": "Source link only; permission required for footage"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2dZaThwTURUTkZnZ1ZMUC1SN0pXR3dpTmlDOFFpZ285SjBVNVdEd0UzX05BRUg5VGV2ZUJZcWEyaTdfaUJONkh2OGVvMDRsYWVEcW0zdGlXbmZLc29aMkt1NGFLdUszVUVJMVBXQ01QdGZTQ0VCLXBQN3M4aTM3dm9zbXVaRWvSAYwBQVVfeXFMUGxGcmZkNWs5RDlmVXRZbUpEX05aVkZOY29EUm5CRnZkVnRNeFdVZGJ3aFljSjgxOVhSLUkzWTZCMW50bFpqYlhMeUdqaTJfLTE1c29rRjZWa0JqWTFLVEtRZHRGT1hpbUtFcHRVd1cwdllPRXVlLXpKcDBHQllvWkdXMHVOMzFqb1lYMUE?oc=5",
+      "title": "Over 2,000 flights canceled as severe storms hit Northeast - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS2dZaThwTURUTkZnZ1ZMUC1SN0pXR3dpTmlDOFFpZ285SjBVNVdEd0UzX05BRUg5VGV2ZUJZcWEyaTdfaUJONkh2OGVvMDRsYWVEcW0zdGlXbmZLc29aMkt1NGFLdUszVUVJMVBXQ01QdGZTQ0VCLXBQN3M4aTM3dm9zbXVaRWvSAYwBQVVfeXFMUGxGcmZkNWs5RDlmVXRZbUpEX05aVkZOY29EUm5CRnZkVnRNeFdVZGJ3aFljSjgxOVhSLUkzWTZCMW50bFpqYlhMeUdqaTJfLTE1c29rRjZWa0JqWTFLVEtRZHRGT1hpbUtFcHRVd1cwdllPRXVlLXpKcDBHQllvWkdXMHVOMzFqb1lYMUE?oc=5",
+      "provider": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-18T16:34:48.000Z",
+      "recordedAt": null,
+      "topic": "US weather storm forecast",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ0hCVnJEVXdNRkR5WHlOVzJGVE1oMWZwbUF3U3p0ZUNaZUdBMHpzQThvY2hVdUlSXzl6T0FZdE4xb1JaeU9EeFlyb2xUT3I2bEpZN3g1MDAwRThWVmR5dGJxSTZMY1BKaFpyZjhVN0kxSEZIUWRuYnBSV19jUjVidnoxRVNwRkZIaEZXX25PRER2SU5WRkJ2NGRVV1cwbUk1d3FsRGdaN243dEl5dFRHOHBJcGVtNkU2TzFRTUJibnVOVnhxWGYxczBFaHFBRkNkUi12RUNic216aDRqUlE?oc=5",
       "title": "Magnitude 7.2 earthquake hits off Japan's Hokkaido coast, tsunami advisory issued; PM Takaichi urges vigilance - Times of Oman",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ0hCVnJEVXdNRkR5WHlOVzJGVE1oMWZwbUF3U3p0ZUNaZUdBMHpzQThvY2hVdUlSXzl6T0FZdE4xb1JaeU9EeFlyb2xUT3I2bEpZN3g1MDAwRThWVmR5dGJxSTZMY1BKaFpyZjhVN0kxSEZIUWRuYnBSV19jUjVidnoxRVNwRkZIaEZXX25PRER2SU5WRkJ2NGRVV1cwbUk1d3FsRGdaN243dEl5dFRHOHBJcGVtNkU2TzFRTUJibnVOVnhxWGYxczBFaHFBRkNkUi12RUNic216aDRqUlE?oc=5",
@@ -707,18 +899,6 @@
       "publishedAt": "2026-12-18T16:15:00.000Z",
       "recordedAt": null,
       "topic": "US weather storm forecast",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zZGlnZXo2Sk9KaExaYng5eWtmTEpYcmpRbk9iQThISUZiOUhCeC1FN1N4elVCSGZzR3l0TjRfOVVjOXJ6R2duZU1HZlJyS3dZZTdUYWRUa0NTUQ?oc=5",
-      "title": "Extreme Weather - Ottawa Citizen",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zZGlnZXo2Sk9KaExaYng5eWtmTEpYcmpRbk9iQThISUZiOUhCeC1FN1N4elVCSGZzR3l0TjRfOVVjOXJ6R2duZU1HZlJyS3dZZTdUYWRUa0NTUQ?oc=5",
-      "provider": "Ottawa Citizen",
-      "publishedAt": "2026-12-18T15:43:31.000Z",
-      "recordedAt": null,
-      "topic": "Canada severe weather",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -820,18 +1000,6 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SRm5yc1dEakp6eW9Hd1pROW8zLWlaQ1JidWZxQWlobzJaNWp0MXUtNmFaT0FhekFSRmZRa3VidmpoYk5WTUhLYjdOdjB3aGVfUFJiVFRRX085VWVZdVA3R2o1bzJuMEl0RkROeWtTWQ?oc=5",
-      "title": "Magnitude 7.1 Earthquake Triggers Tsunami Alert Near Kuril Islands - Peradaban.id",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SRm5yc1dEakp6eW9Hd1pROW8zLWlaQ1JidWZxQWlobzJaNWp0MXUtNmFaT0FhekFSRmZRa3VidmpoYk5WTUhLYjdOdjB3aGVfUFJiVFRRX085VWVZdVA3R2o1bzJuMEl0RkROeWtTWQ?oc=5",
-      "provider": "Peradaban.id",
-      "publishedAt": "2026-12-18T14:35:08.000Z",
-      "recordedAt": null,
-      "topic": "USGS earthquake tsunami",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nLWJ5ejBWbEhPM1ZfUHI1ajhIQUs4SFJlMUYxdUVPcjZzYndoSlhvLXVYMUR1RFJtUTJiMHJabzJ2ODNOOHI2UVMwZzZKZk11QnVEWWRlSVIwd24zeVZJdF95ejFuSGVTR3lrYUVIeUw5NkhLTWZURg?oc=5",
       "title": "Canada Winter Storm Alerts: B.C. Snowfall Warning Raises Holiday Travel Risks - Aktualita.co",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9nLWJ5ejBWbEhPM1ZfUHI1ajhIQUs4SFJlMUYxdUVPcjZzYndoSlhvLXVYMUR1RFJtUTJiMHJabzJ2ODNOOHI2UVMwZzZKZk11QnVEWWRlSVIwd24zeVZJdF95ejFuSGVTR3lrYUVIeUw5NkhLTWZURg?oc=5",
@@ -839,18 +1007,6 @@
       "publishedAt": "2026-12-18T14:34:45.000Z",
       "recordedAt": null,
       "topic": "Canada severe weather",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRZmZabjVIRWRHSUFaRHZ2ZmdieTd5VTNCZWRhVGVIYm9tT215M2M3UU4zWVByUEpJbTU1c1F2SGdWVjFaRjFWRmJJNEZuMmlKaEdXTEFtREhfWWlMb1FuN09xZkRvZUxqS2NabE4ycDZnQzVSM2dINw?oc=5",
-      "title": "Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says, World News - AsiaOne.com",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRZmZabjVIRWRHSUFaRHZ2ZmdieTd5VTNCZWRhVGVIYm9tT215M2M3UU4zWVByUEpJbTU1c1F2SGdWVjFaRjFWRmJJNEZuMmlKaEdXTEFtREhfWWlMb1FuN09xZkRvZUxqS2NabE4ycDZnQzVSM2dINw?oc=5",
-      "provider": "AsiaOne.com",
-      "publishedAt": "2026-12-18T14:33:00.000Z",
-      "recordedAt": null,
-      "topic": "USGS earthquake tsunami",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -873,18 +1029,6 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRnh2aGl0Z0NkM3NfVlhySXUwRE5ETWNZNVFoWVhZVmxlQWwyOTZhU2t2dEtJZ2tETm9zQjB5VGNUVlJmZDF6WjdPVEs5S3IxUlM4TnFLTEpyTjVMUnNqSG8zamNUUjJnSXlPdmhPYTRXZmd2T3ZTa2R0dmpjbWI1U1JKQ2llaUJodjhpNG03OWpFOURsaXVkZEFITmhCdWhMVmQza1J6T2JsSGJIYnYybjU3YV9QckczTlRRZTFNZmtpUHcxX01HRGxxZWlJWm1yQ0HSAdcBQVVfeXFMTnhkWklkMW83U05KbW1BVkVuc29wS2dnc1VTRlIzdW56TE9KTUl2QzBDUjBabzRCOU9GNlNyeE16dXRBNzVGOTl3RThkRjVpTFJfRDlJUFA1WUxNbm5nS3VYdWlTaUkyV0FSWlNtR1RGbnVFNUJUeTBUYVRoZk5wYk9GV0NuRmU0RElHN1dNdW9qZjlhdHp5VGRaWE56ODdjQV9RXzVBZ3o3UVRTZ0tDX3A3SENzc1J0NTNIeGZpZHJNUEMyd01BNTdOQXNjUF9mZTUtOE5zWG8?oc=5",
       "provider": "Mathrubhumi English",
       "publishedAt": "2026-12-18T14:15:21.000Z",
-      "recordedAt": null,
-      "topic": "USGS earthquake tsunami",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLW91ZTlIYlhVbnMtSk02VVVTN015UFhocURNWEZuWUtvY3puUlIzWk1KWUtSUE5vNjMtVGFvSEhQYW50QU1FYTFtdEE0Y0I1V2pfMThiV09iWjBpYWRVb1YzN1l1Zk5UeTlkTnNUczg5em5xLWZvNmNvUEJZTkk4SjQwc2FveHRQN2hhVVRvUW1xSFRIenpiMFFTZ3lQT1lu?oc=5",
-      "title": "Magnitude 7.1 earthquake strikes near Russia's Shikotan Island - Apa.az",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLW91ZTlIYlhVbnMtSk02VVVTN015UFhocURNWEZuWUtvY3puUlIzWk1KWUtSUE5vNjMtVGFvSEhQYW50QU1FYTFtdEE0Y0I1V2pfMThiV09iWjBpYWRVb1YzN1l1Zk5UeTlkTnNUczg5em5xLWZvNmNvUEJZTkk4SjQwc2FveHRQN2hhVVRvUW1xSFRIenpiMFFTZ3lQT1lu?oc=5",
-      "provider": "Apa.az",
-      "publishedAt": "2026-12-18T14:13:00.000Z",
       "recordedAt": null,
       "topic": "USGS earthquake tsunami",
       "image": null,
@@ -923,6 +1067,18 @@
       "publishedAt": "2026-12-18T14:01:33.000Z",
       "recordedAt": null,
       "topic": "California snowstorm Sierra Nevada",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUstc016cm43aUpJT1Z3THZuTmhIQXROVFhjTlBqZ3Q5ekMwOHVZM1pBSWVKZERtalY2RjVnbGxFNVV1TlhxZ3NtYUkwMlc4RUQ2QnEzNDZkemQ0c1NIQkxZeDFrMGF3UEdwcWNwYnVkenJ0Ull6YTFqV3pnT1MyOVFDRG5iZ0E4RjZiVzRGWXZIN2t6czRHem43NzQ4b3VwSnfSAacBQVVfeXFMTnhjeWhoUUZsOHktRUFjMlJ5Zmo1ZExHaDM3NEMwZUY4elQ4eEwzclhwc2dyMjhFZGVzcTZnUFBGQlhjNmZOY3lVQ2NkY3RnNGdiNndCMmR5bGI2Yi1ma1RYVTBIbnhtRW1BQmplWmkyZHhGZ1BVYUVneWNhYXVYSlkxcDM4VGFlWkdYVDA0MmktdGJOVjZNRzM3NXNWZ3dxNFRhcXNELXM?oc=5",
+      "title": "Some California beaches forced to close after 'unusually high' ocean water levels from Tropical Storm Rachel - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUstc016cm43aUpJT1Z3THZuTmhIQXROVFhjTlBqZ3Q5ekMwOHVZM1pBSWVKZERtalY2RjVnbGxFNVV1TlhxZ3NtYUkwMlc4RUQ2QnEzNDZkemQ0c1NIQkxZeDFrMGF3UEdwcWNwYnVkenJ0Ull6YTFqV3pnT1MyOVFDRG5iZ0E4RjZiVzRGWXZIN2t6czRHem43NzQ4b3VwSnfSAacBQVVfeXFMTnhjeWhoUUZsOHktRUFjMlJ5Zmo1ZExHaDM3NEMwZUY4elQ4eEwzclhwc2dyMjhFZGVzcTZnUFBGQlhjNmZOY3lVQ2NkY3RnNGdiNndCMmR5bGI2Yi1ma1RYVTBIbnhtRW1BQmplWmkyZHhGZ1BVYUVneWNhYXVYSlkxcDM4VGFlWkdYVDA0MmktdGJOVjZNRzM3NXNWZ3dxNFRhcXNELXM?oc=5",
+      "provider": "ABC News - Breaking News, Latest News and Videos",
+      "publishedAt": "2026-12-18T13:57:46.000Z",
+      "recordedAt": null,
+      "topic": "California coastal waves storm",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -1036,6 +1192,18 @@
       "license": "Source link only; permission required for footage"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcDZSMEJTU2MzRE1DWUpxN0FTakRlaTJyT3pVMXdRYUs0NjFTVFBJSEQzWTl6MlIzbHJKb3l2Mi1nbW50QmJSZnZTU0UxclRhbjdOdko3Q2lwVVNYNjhxV1Y0bUlQLU9GVkIzOUlueWFDa1hXc3Q1cm1nYkVBMFNxWEdHcFQzS0RDQTg0YWlPc1lYbFB4NDEzaG5RTVJYc3Fwd3FUR1FSc2xUS0VmM01wSjZB0gG3AUFVX3lxTE43LVlDMURVSmh5S2JNbEZrdXFBbHc5VngyRjhpcmJGM095bF9xYU5MS1FsdHdwNi1TeC1lS3B1eUZmVHJhQWRSTFBldUkyY1p0VHhEYUIzSUhpWXAwUXJqN2s0bnp5czA4eVUyZnVWTGlYeTA1bmFsaDFzdkNOSmFUMUd4b1RjclJsY05Ydm1wSU9xRlRJNjdtR21MUkY4LXdDZnVScDRHbjNYT2t0eGhoX1o3WThyZw?oc=5",
+      "title": "Powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather or snow - FOX Weather",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcDZSMEJTU2MzRE1DWUpxN0FTakRlaTJyT3pVMXdRYUs0NjFTVFBJSEQzWTl6MlIzbHJKb3l2Mi1nbW50QmJSZnZTU0UxclRhbjdOdko3Q2lwVVNYNjhxV1Y0bUlQLU9GVkIzOUlueWFDa1hXc3Q1cm1nYkVBMFNxWEdHcFQzS0RDQTg0YWlPc1lYbFB4NDEzaG5RTVJYc3Fwd3FUR1FSc2xUS0VmM01wSjZB0gG3AUFVX3lxTE43LVlDMURVSmh5S2JNbEZrdXFBbHc5VngyRjhpcmJGM095bF9xYU5MS1FsdHdwNi1TeC1lS3B1eUZmVHJhQWRSTFBldUkyY1p0VHhEYUIzSUhpWXAwUXJqN2s0bnp5czA4eVUyZnVWTGlYeTA1bmFsaDFzdkNOSmFUMUd4b1RjclJsY05Ydm1wSU9xRlRJNjdtR21MUkY4LXdDZnVScDRHbjNYT2t0eGhoX1o3WThyZw?oc=5",
+      "provider": "FOX Weather",
+      "publishedAt": "2026-12-18T11:58:00.000Z",
+      "recordedAt": null,
+      "topic": "US weather storm forecast",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJSWt6V0NqTDlGTnVsX0laOEkxaHc0alRtbEJvSVRvVVM5Tk95ZGx0Q2x6b2xuZXZZQ0NuLVZ3Z3Rac3BWZks4bUVyQXM0ZWRXazM2NmxpZVhPQXFRWWdUVVZPNmNYZG1ZVTF3TGgtOERyZ1E?oc=5",
       "title": "Senate Unanimously Passes Bill Authorizing NOAA to Acquire Up to Nine New Hurricane Hunter Aircraft - Avi-Go",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBJSWt6V0NqTDlGTnVsX0laOEkxaHc0alRtbEJvSVRvVVM5Tk95ZGx0Q2x6b2xuZXZZQ0NuLVZ3Z3Rac3BWZks4bUVyQXM0ZWRXazM2NmxpZVhPQXFRWWdUVVZPNmNYZG1ZVTF3TGgtOERyZ1E?oc=5",
@@ -1061,7 +1229,7 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3lTSm1Xb0ZYandQRDJUb09NX3ZXVERIQmN2RUdoNlQtcHRzSFRtLXNiY2JQUlJWOERTS18xY0p2UGNJdk5tQlBTQUJRMDlxZGFkRDBVX1RTV3N2WjZtVlpCY19iOUZxY2ExeU83VkZ4Ynkxb191bUtsd3lSVV95aFpoelJFUVoyX3dvZzJBZXVmVUVYaFhBcUpFSWluX0lXRjAxODN4bk9GQ2w5dEhiVF9MNkV4M2FkcGw3R2UzamR1T1E?oc=5",
-      "title": "Sunday storm fuels significant snowfall threat in Atlantic Canada - The Weather Network",
+      "title": "Powerful Sunday storm threatens Atlantic Canada with 50 cm of snow - The Weather Network",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3lTSm1Xb0ZYandQRDJUb09NX3ZXVERIQmN2RUdoNlQtcHRzSFRtLXNiY2JQUlJWOERTS18xY0p2UGNJdk5tQlBTQUJRMDlxZGFkRDBVX1RTV3N2WjZtVlpCY19iOUZxY2ExeU83VkZ4Ynkxb191bUtsd3lSVV95aFpoelJFUVoyX3dvZzJBZXVmVUVYaFhBcUpFSWluX0lXRjAxODN4bk9GQ2w5dEhiVF9MNkV4M2FkcGw3R2UzamR1T1E?oc=5",
       "provider": "The Weather Network",
       "publishedAt": "2026-12-18T11:40:00.000Z",
@@ -1079,6 +1247,18 @@
       "publishedAt": "2026-12-18T11:32:09.000Z",
       "recordedAt": null,
       "topic": "California atmospheric river flooding",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRkJ0QXg5T3VUR0M0MzNXMXlzNkk0UElobFZSSWRVTS1xekxBZ2pfSld0ZjJXVmtmUzBGX1hpNTFNcmZUZ1FRMlo5OERBcEFjRzdlaFB6UXMxcnJwRzJHRVhOT0I1Nk9RdmZ2VmNYMlBXd2NPWUNOcnpDLXlGQXI3NXNFWURFdnRCeklDYk1Hc09ZXzNPZm0ta2pWUVZMNVZmNDBVNTVn?oc=5",
+      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos - inkl",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRkJ0QXg5T3VUR0M0MzNXMXlzNkk0UElobFZSSWRVTS1xekxBZ2pfSld0ZjJXVmtmUzBGX1hpNTFNcmZUZ1FRMlo5OERBcEFjRzdlaFB6UXMxcnJwRzJHRVhOT0I1Nk9RdmZ2VmNYMlBXd2NPWUNOcnpDLXlGQXI3NXNFWURFdnRCeklDYk1Hc09ZXzNPZm0ta2pWUVZMNVZmNDBVNTVn?oc=5",
+      "provider": "inkl",
+      "publishedAt": "2026-12-18T11:17:06.000Z",
+      "recordedAt": null,
+      "topic": "UK flooding storm",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -1127,6 +1307,18 @@
       "publishedAt": "2026-12-18T09:32:32.000Z",
       "recordedAt": null,
       "topic": "California atmospheric river flooding",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWjJsQzBHOUZvWHI5dXBIS2REQTlxM1h1RHFBVVdiLS1PMEEwbm9vOHpJNFhtWjRGWGxGTWlqMk1jQkZMbHJZalQwNE93S1liNDg2Z2lIRndTdUJSUEpaNEpTajZIYkFVc2dNaUhGc21wN2Y5dGZRT2xQSDhRQWc5SUplUUQtQm9VemZES2RRS29WOXVDem5TSUFlVUcyMHFjSnQ4M2E1VURSc0pxSUM4Qlpn?oc=5",
+      "title": "What are Canada’s odds of a white Christmas this year? - The Weather Network",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWjJsQzBHOUZvWHI5dXBIS2REQTlxM1h1RHFBVVdiLS1PMEEwbm9vOHpJNFhtWjRGWGxGTWlqMk1jQkZMbHJZalQwNE93S1liNDg2Z2lIRndTdUJSUEpaNEpTajZIYkFVc2dNaUhGc21wN2Y5dGZRT2xQSDhRQWc5SUplUUQtQm9VemZES2RRS29WOXVDem5TSUFlVUcyMHFjSnQ4M2E1VURSc0pxSUM4Qlpn?oc=5",
+      "provider": "The Weather Network",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "recordedAt": null,
+      "topic": "Canada severe weather",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -1216,18 +1408,6 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUstc016cm43aUpJT1Z3THZuTmhIQXROVFhjTlBqZ3Q5ekMwOHVZM1pBSWVKZERtalY2RjVnbGxFNVV1TlhxZ3NtYUkwMlc4RUQ2QnEzNDZkemQ0c1NIQkxZeDFrMGF3UEdwcWNwYnVkenJ0Ull6YTFqV3pnT1MyOVFDRG5iZ0E4RjZiVzRGWXZIN2t6czRHem43NzQ4b3VwSnfSAacBQVVfeXFMTnhjeWhoUUZsOHktRUFjMlJ5Zmo1ZExHaDM3NEMwZUY4elQ4eEwzclhwc2dyMjhFZGVzcTZnUFBGQlhjNmZOY3lVQ2NkY3RnNGdiNndCMmR5bGI2Yi1ma1RYVTBIbnhtRW1BQmplWmkyZHhGZ1BVYUVneWNhYXVYSlkxcDM4VGFlWkdYVDA0MmktdGJOVjZNRzM3NXNWZ3dxNFRhcXNELXM?oc=5",
-      "title": "Some California beaches forced to close after 'unusually high' ocean water levels from Tropical Storm Rachel - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUstc016cm43aUpJT1Z3THZuTmhIQXROVFhjTlBqZ3Q5ekMwOHVZM1pBSWVKZERtalY2RjVnbGxFNVV1TlhxZ3NtYUkwMlc4RUQ2QnEzNDZkemQ0c1NIQkxZeDFrMGF3UEdwcWNwYnVkenJ0Ull6YTFqV3pnT1MyOVFDRG5iZ0E4RjZiVzRGWXZIN2t6czRHem43NzQ4b3VwSnfSAacBQVVfeXFMTnhjeWhoUUZsOHktRUFjMlJ5Zmo1ZExHaDM3NEMwZUY4elQ4eEwzclhwc2dyMjhFZGVzcTZnUFBGQlhjNmZOY3lVQ2NkY3RnNGdiNndCMmR5bGI2Yi1ma1RYVTBIbnhtRW1BQmplWmkyZHhGZ1BVYUVneWNhYXVYSlkxcDM4VGFlWkdYVDA0MmktdGJOVjZNRzM3NXNWZ3dxNFRhcXNELXM?oc=5",
-      "provider": "ABC News - Breaking News, Latest News and Videos",
-      "publishedAt": "2026-12-18T01:15:01.000Z",
-      "recordedAt": null,
-      "topic": "California coastal waves storm",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbVZiLWNtVDV4SXJaeHM4NFpmVUFHYXlpQkhvY1FlSldhT1BscC0xc3A4NV9XcEdBazRqX0xfNTluMTU3bEhGenRTZzA4a19RdndET0l1aVVNeXpMU2FyQ1dPUXBjUEl5WlRrOHZxTUt4cFNTNFNRQThTLTNoZ2UwSG9TcmFOUWZIaTA4?oc=5",
       "title": "Summer is here – are your landlords’ properties ready for wild weather? - Elite Agent",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbVZiLWNtVDV4SXJaeHM4NFpmVUFHYXlpQkhvY1FlSldhT1BscC0xc3A4NV9XcEdBazRqX0xfNTluMTU3bEhGenRTZzA4a19RdndET0l1aVVNeXpMU2FyQ1dPUXBjUEl5WlRrOHZxTUt4cFNTNFNRQThTLTNoZ2UwSG9TcmFOUWZIaTA4?oc=5",
@@ -1271,6 +1451,18 @@
       "publishedAt": "2026-12-17T22:54:00.000Z",
       "recordedAt": null,
       "topic": "California snowstorm Sierra Nevada",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObkZYNlRjSnM0SWVRRzhRQ1YzbURlVXpKX0d3eVdIOW92VmNVX3JzUDJXWEdlMmVIVHNKWk1kN3g3TWtNZEtDLTRaWWdyelRRaE42cFVCVnFneFpIUkdGcjlOYU5lMDZhTVhpa3pjQTdUNVJmMlcwOHRtYTBlNkNfdXpDRUNBSUpTM1RyMDBSLWFndk5GbWdKeFlXd09RZUt3MHVFQWZEbw?oc=5",
+      "title": "Oregon’s weather turns wild, bringing heavy rain, low-elevation snow - Statesman Journal",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObkZYNlRjSnM0SWVRRzhRQ1YzbURlVXpKX0d3eVdIOW92VmNVX3JzUDJXWEdlMmVIVHNKWk1kN3g3TWtNZEtDLTRaWWdyelRRaE42cFVCVnFneFpIUkdGcjlOYU5lMDZhTVhpa3pjQTdUNVJmMlcwOHRtYTBlNkNfdXpDRUNBSUpTM1RyMDBSLWFndk5GbWdKeFlXd09RZUt3MHVFQWZEbw?oc=5",
+      "provider": "Statesman Journal",
+      "publishedAt": "2026-12-17T22:34:06.000Z",
+      "recordedAt": null,
+      "topic": "California atmospheric river flooding",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -1420,13 +1612,13 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPOFd3bExPX1diOFhLVlA4T1ZUV1VwMTZmTEVndWIwbjVyTjRzQU1LTWV5aHpWMFNHanBtQm94MVozclh1aXFuOF82WU5QaUI0bk12WHdVSXVwSDd3VEQ4dlVxQTBPYU1iMUh5SmxjNUo1OHpxRkRuNmRFWXdjUXoxeE5GTUpvZ01QdERCQWtMa1ZoZUJtRV9JNWlYYWJEMkhnRUJUcmFJM0ZvcDZmSmkySDkzd3dkU1FhTFp4Q0Q4TDlDaHpfYl9fX25hQWgtWVB0NklibmRBYTBmRkp1ZlNITTVLN1JWSXZ5LVdybTdCVGFRT052TzBqYjhHNTRlaEdveHo2NjZxVUJ3NUpDdVJuWGxBZ0FYb0luUEp3a1hhNDJ2RE1Ja2lXMmxSQdIBsAJBVV95cUxPWUVwYjMyVW42XzAybWk4TkxZbTFGZl81TUIwWVVqXzhxSGZ4WUxUcGpWYnQ5OTdaNlNqb1VNRXpXYWtQSjM0N04wMVRyQkFybF9sbWNHdWoyM0xuVDVFZG1GX2REZVpKdGl0ZWdOa1Z5bDQ0ek82TDZRV2xOSzJvcHQtMEE5T0V3RnM3YkkxeklqUERrQ0xZeWprcGdXcFEzV2NTbkZMY2VvODNpOWJBMGYwZnNvOVZneTlRR2pPUnZZZnhIZFV1dXVmOVNJMWM3NTliX0FOZzRlblVxSmVWLVczcnBZRHBlc0s3R0JXVzh5QkQ1dENxcmhOekdHOGV1QTZIRk90TXVHMjNYaEhJVUR5ejMtekRFdTdvVG5lbF93MDlOOHYwQ3gxVGtiM3U3?oc=5",
-      "title": "NASA’s Terra satellite was designed for a 6-year mission after its 1999 launch, but by 2018 it had comple - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPOFd3bExPX1diOFhLVlA4T1ZUV1VwMTZmTEVndWIwbjVyTjRzQU1LTWV5aHpWMFNHanBtQm94MVozclh1aXFuOF82WU5QaUI0bk12WHdVSXVwSDd3VEQ4dlVxQTBPYU1iMUh5SmxjNUo1OHpxRkRuNmRFWXdjUXoxeE5GTUpvZ01QdERCQWtMa1ZoZUJtRV9JNWlYYWJEMkhnRUJUcmFJM0ZvcDZmSmkySDkzd3dkU1FhTFp4Q0Q4TDlDaHpfYl9fX25hQWgtWVB0NklibmRBYTBmRkp1ZlNITTVLN1JWSXZ5LVdybTdCVGFRT052TzBqYjhHNTRlaEdveHo2NjZxVUJ3NUpDdVJuWGxBZ0FYb0luUEp3a1hhNDJ2RE1Ja2lXMmxSQdIBsAJBVV95cUxPWUVwYjMyVW42XzAybWk4TkxZbTFGZl81TUIwWVVqXzhxSGZ4WUxUcGpWYnQ5OTdaNlNqb1VNRXpXYWtQSjM0N04wMVRyQkFybF9sbWNHdWoyM0xuVDVFZG1GX2REZVpKdGl0ZWdOa1Z5bDQ0ek82TDZRV2xOSzJvcHQtMEE5T0V3RnM3YkkxeklqUERrQ0xZeWprcGdXcFEzV2NTbkZMY2VvODNpOWJBMGYwZnNvOVZneTlRR2pPUnZZZnhIZFV1dXVmOVNJMWM3NTliX0FOZzRlblVxSmVWLVczcnBZRHBlc0s3R0JXVzh5QkQ1dENxcmhOekdHOGV1QTZIRk90TXVHMjNYaEhJVUR5ejMtekRFdTdvVG5lbF93MDlOOHYwQ3gxVGtiM3U3?oc=5",
-      "provider": "The Times of India",
-      "publishedAt": "2026-12-17T18:40:00.000Z",
+      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0Q5d3d3WFNiNzNDNjRCZ1BFTHE5blBKQ3dLWTd1OU0xQ3NaNkZXd3RkV3BFWDJJQlUwbjlheXJVZl9mRnkzNFgwYk9sX0tXYzRnR0lZZ1VZVUlldW1xSEExYy1tOUlKRkJhYXNDQmd2QkVPYjFRMWxqRkhyT2tQMV9Ld3VIakJSU29IaERfdWRxckM1cnYwZFpyNTM2blJnbkU0MG9hUGNuU0RLZTUxemlncGlTRGF6b3JPRkRPM2ZmY0NJUFE?oc=5",
+      "title": "Strong Hurricanes Are Decaying Faster After Landfall While Weaker Storms Linger Longer - Jackson School of Geosciences",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0Q5d3d3WFNiNzNDNjRCZ1BFTHE5blBKQ3dLWTd1OU0xQ3NaNkZXd3RkV3BFWDJJQlUwbjlheXJVZl9mRnkzNFgwYk9sX0tXYzRnR0lZZ1VZVUlldW1xSEExYy1tOUlKRkJhYXNDQmd2QkVPYjFRMWxqRkhyT2tQMV9Ld3VIakJSU29IaERfdWRxckM1cnYwZFpyNTM2blJnbkU0MG9hUGNuU0RLZTUxemlncGlTRGF6b3JPRkRPM2ZmY0NJUFE?oc=5",
+      "provider": "Jackson School of Geosciences",
+      "publishedAt": "2026-12-17T18:37:33.000Z",
       "recordedAt": null,
-      "topic": "NASA earth science weather",
+      "topic": "NOAA hurricane storm",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -1487,6 +1679,18 @@
       "publishedAt": "2026-12-17T18:01:03.000Z",
       "recordedAt": null,
       "topic": "Australia severe weather",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTFnbnJBOE9rcnRtNEc5N0JuYU9QUDFETE4zMEYwNnBZaDV1YXhZZVBZa051Wk9DWUVpRGdJdmhicDFhVk82UkNJMEo1cFhBSWpmN1cybmthbEM2MHI4TXZQYU94U1ctd015MVZnbXduMlBzZWROYXAxeWg4bWpIdXh5M0tKV2s4bVhwYTZFbms3U09YTEdVVF83YnRyU1VTeXhj?oc=5",
+      "title": "Polar Vortex May Bring Winter Weather Just in Time for Christmas - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTFnbnJBOE9rcnRtNEc5N0JuYU9QUDFETE4zMEYwNnBZaDV1YXhZZVBZa051Wk9DWUVpRGdJdmhicDFhVk82UkNJMEo1cFhBSWpmN1cybmthbEM2MHI4TXZQYU94U1ctd015MVZnbXduMlBzZWROYXAxeWg4bWpIdXh5M0tKV2s4bVhwYTZFbms3U09YTEdVVF83YnRyU1VTeXhj?oc=5",
+      "provider": "Gizmodo",
+      "publishedAt": "2026-12-17T17:50:09.000Z",
+      "recordedAt": null,
+      "topic": "polar vortex winter North America",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -1672,18 +1876,6 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUM5X1pibjhMbV81d2FuNEd4ck5TdjN1ODJOOUlJRHlLRU9HNHdEVkZScVVIa052cXhqN0JDcXV5ZjhwWG8yZC1JYjRFQTFsRFV2T0ZXd3BSQ3lrMkRoemctWjB4QWpsQ1RtU20wVlMxQkpqV3dzbnJ2TjVTTWVteXhPWmZ2YzNxbWcxRFdQUUUyYXNTUTB4cmtCczk?oc=5",
-      "title": "California beaches face dangerous surf ahead of holiday king tides and coastal flooding - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUM5X1pibjhMbV81d2FuNEd4ck5TdjN1ODJOOUlJRHlLRU9HNHdEVkZScVVIa052cXhqN0JDcXV5ZjhwWG8yZC1JYjRFQTFsRFV2T0ZXd3BSQ3lrMkRoemctWjB4QWpsQ1RtU20wVlMxQkpqV3dzbnJ2TjVTTWVteXhPWmZ2YzNxbWcxRFdQUUUyYXNTUTB4cmtCczk?oc=5",
-      "provider": "New York Post",
-      "publishedAt": "2026-12-17T14:30:00.000Z",
-      "recordedAt": null,
-      "topic": "California coastal waves storm",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sbEZZcTREaUZXMTMwcFFYTFdadjdLeXJrZ0RBc3FmY1JCZTRSVDlaSmhobTI3aWVOQlpwci1PcDhvSUtjRlZUdmwtdUd3M3NvLVJTcFhSa0RFcVlKUjc5LWN0Ui0?oc=5",
       "title": "Polar Vortex Weakening Raises January Cold Risk in North America - Peradaban.id",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9sbEZZcTREaUZXMTMwcFFYTFdadjdLeXJrZ0RBc3FmY1JCZTRSVDlaSmhobTI3aWVOQlpwci1PcDhvSUtjRlZUdmwtdUd3M3NvLVJTcFhSa0RFcVlKUjc5LWN0Ui0?oc=5",
@@ -1828,18 +2020,6 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSTU5SkFwQkFHc0dZQ3NsRDJMZVJ6VDJ5WlJaWXVZN2pTaVJuc2VtdklMWmhROUIteHhwOVplSUpxbkdQWWNrWDA4RmcxLXo3NXk3Zm1Jd2o4akptdnM2Ujk4a0NXWFltZm8zWllmaFg2c3hJa2ROeDJySGRXbF8xcEhVMVYwZm9IVWxRNGN1MUFYN3ZTd2QyblhVTU4tcTF6?oc=5",
-      "title": "For the first time, astronomers have observed a strange structure at the edge of the solar system that protects Earth - www.unian.info",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSTU5SkFwQkFHc0dZQ3NsRDJMZVJ6VDJ5WlJaWXVZN2pTaVJuc2VtdklMWmhROUIteHhwOVplSUpxbkdQWWNrWDA4RmcxLXo3NXk3Zm1Jd2o4akptdnM2Ujk4a0NXWFltZm8zWllmaFg2c3hJa2ROeDJySGRXbF8xcEhVMVYwZm9IVWxRNGN1MUFYN3ZTd2QyblhVTU4tcTF6?oc=5",
-      "provider": "www.unian.info",
-      "publishedAt": "2026-12-17T11:00:00.000Z",
-      "recordedAt": null,
-      "topic": "NASA earth science weather",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbUtCRHVoRFI3OEhFN3ppVUQ2LWNfekFfODU1dmdabDBDUlZncGVKODVieFVPUjdOMGpfdlViMGczSGZiOWJ4VlE3X1Q1WFpoNHRhOWI1aE1YOUgwdHQ1ZkhtcVhhWWxXbUhxNFJzMTVZaFFETnBnRVh0bzY1UzBiU3dCTDd0QQ?oc=5",
       "title": "Hawai'i's Kīlauea volcano is creating a lava shield that could one day send flows outside the summit - The Cool Down",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbUtCRHVoRFI3OEhFN3ppVUQ2LWNfekFfODU1dmdabDBDUlZncGVKODVieFVPUjdOMGpfdlViMGczSGZiOWJ4VlE3X1Q1WFpoNHRhOWI1aE1YOUgwdHQ1ZkhtcVhhWWxXbUhxNFJzMTVZaFFETnBnRVh0bzY1UzBiU3dCTDd0QQ?oc=5",
@@ -1924,6 +2104,30 @@
       "license": "Source link only; permission required for footage"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmlMNE05XzVkcGllT2lRc0dLbWowTEt6OFJEMmpTSVNHcjhzZk1ENDJFZlgzcnhrRUZXOEVURDJoREdrRkgweFNGZGMwMXc3WEJDVl9DV3RYN05FQ1Z0ckZkcVE1WHhfT2ttQkg5RXVyd3RKc3hNS3BWdmRjcmRJTDJpR2RQSHhaTENUOU9PLW1jSWo1bFZEVGIwaw?oc=5",
+      "title": "Thanksgiving Weather Forecast 2026: What to Expect Across the U.S. - Farmers' Almanac",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZmlMNE05XzVkcGllT2lRc0dLbWowTEt6OFJEMmpTSVNHcjhzZk1ENDJFZlgzcnhrRUZXOEVURDJoREdrRkgweFNGZGMwMXc3WEJDVl9DV3RYN05FQ1Z0ckZkcVE1WHhfT2ttQkg5RXVyd3RKc3hNS3BWdmRjcmRJTDJpR2RQSHhaTENUOU9PLW1jSWo1bFZEVGIwaw?oc=5",
+      "provider": "Farmers' Almanac",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "recordedAt": null,
+      "topic": "US weather storm forecast",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QUU1NMTBoWm9yc3JQNlRmYkJPN2cwVXo3c2k4UE1nUGtTV2hyRDB2cGw1Ql9rb2FNbXZvUGlmU01mM3pGNzZrSF94Qm5lTDhzdUJMdXVQdE0yOGlaRF9jN0NBZFoxX096ZVZmbUVFdEtLLTJV?oc=5",
+      "title": "Alert, ON Current Weather - The Weather Network",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QUU1NMTBoWm9yc3JQNlRmYkJPN2cwVXo3c2k4UE1nUGtTV2hyRDB2cGw1Ql9rb2FNbXZvUGlmU01mM3pGNzZrSF94Qm5lTDhzdUJMdXVQdE0yOGlaRF9jN0NBZFoxX096ZVZmbUVFdEtLLTJV?oc=5",
+      "provider": "The Weather Network",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "recordedAt": null,
+      "topic": "Canada severe weather",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFZGYWlwRlU2UXdjZnlmX3dCTnY1TnJQYzJxd1RDNWVWUXFOOU9BbEQzRHgzTVBURWF2ampXOXNCenZJa0xGemdyNzNfR3FHblBETVhORjl6TmZaaERHTEJzUklaeF9FZDNzVWFFMEVxZHRTUi1BQ05SUkpKNkJhaXBManBnaktJT1V3?oc=5",
       "title": "El Niño and the UK: Understand the risks and how to prepare - British Red Cross",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFZGYWlwRlU2UXdjZnlmX3dCTnY1TnJQYzJxd1RDNWVWUXFOOU9BbEQzRHgzTVBURWF2ampXOXNCenZJa0xGemdyNzNfR3FHblBETVhORjl6TmZaaERHTEJzUklaeF9FZDNzVWFFMEVxZHRTUi1BQ05SUkpKNkJhaXBManBnaktJT1V3?oc=5",
@@ -1943,6 +2147,18 @@
       "publishedAt": "2026-12-17T06:25:18.000Z",
       "recordedAt": null,
       "topic": "California atmospheric river flooding",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdEQ4N1ZrV203SmFGQkFIVHhLUm4xam5xSml1OUMwSnNxR0c5aGRyZFl5QzUxb01FM3RzbWxZMXpIeTVPS0h2NElCSVRyeDFoYWNFU1RPQVNKZGp0WWJ3SnR4Z0NzNXB0eEVMNld2UW41aGM1dHlJOEZ4LW1zdllnUTN6bm1qYTIwUDZoM2gzdkI2a3dZTlotQTZLOTNNT2YtSUJtLWZ4Z2tneWZEa3BCbk43VTROMENzUUJ4TEs4STQ1RDlRdjVhQi1pNldxOGl2SzVJTXRRSkZOLS1uaElSRWhJaGJLY3hmT3JXMnBmX0pCNHdKZm1pM0NSM1NZcG1yaGF6bk81WdIBjAJBVV95cUxPMmI4NlUtMGxCTGV5RzBmbzRHeHJpY0M0dHpIOEE5NHVvNjhHWGVna1JBSnp6TV9jT0dkYnpFRktDMlJOM2J6MHQzaHdiZEhtNFhlWW8wUjFiNUxSUk9NZDllTDcxd0VjalIzQTVqWXlVUzl5bHEtWE9leUZ6ckpYZ190OVZRZXJ3Ml84WVl2cXZvZzVZYWtYYTl6eHJIbzZpNUZaems1Qm92cUVPemxNaXBNbElSbWFTQVBqaHo0RjA1YmZLUUFiQ3VsXzVBRF9uM2lOQlhKQ2xDSVdIUlRVYXViRjVZSUVTZEh2cWJvNVYtWDRxbVFVc1BBaG9GdGlpMVdjMm1vRnluUkdH?oc=5",
+      "title": "Australia’s Summer Preparedness Gap: More Than Half of Aussies Have No Emergency Plan as El Niño Heat Looms - The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdEQ4N1ZrV203SmFGQkFIVHhLUm4xam5xSml1OUMwSnNxR0c5aGRyZFl5QzUxb01FM3RzbWxZMXpIeTVPS0h2NElCSVRyeDFoYWNFU1RPQVNKZGp0WWJ3SnR4Z0NzNXB0eEVMNld2UW41aGM1dHlJOEZ4LW1zdllnUTN6bm1qYTIwUDZoM2gzdkI2a3dZTlotQTZLOTNNT2YtSUJtLWZ4Z2tneWZEa3BCbk43VTROMENzUUJ4TEs4STQ1RDlRdjVhQi1pNldxOGl2SzVJTXRRSkZOLS1uaElSRWhJaGJLY3hmT3JXMnBmX0pCNHdKZm1pM0NSM1NZcG1yaGF6bk81WdIBjAJBVV95cUxPMmI4NlUtMGxCTGV5RzBmbzRHeHJpY0M0dHpIOEE5NHVvNjhHWGVna1JBSnp6TV9jT0dkYnpFRktDMlJOM2J6MHQzaHdiZEhtNFhlWW8wUjFiNUxSUk9NZDllTDcxd0VjalIzQTVqWXlVUzl5bHEtWE9leUZ6ckpYZ190OVZRZXJ3Ml84WVl2cXZvZzVZYWtYYTl6eHJIbzZpNUZaems1Qm92cUVPemxNaXBNbElSbWFTQVBqaHo0RjA1YmZLUUFiQ3VsXzVBRF9uM2lOQlhKQ2xDSVdIUlRVYXViRjVZSUVTZEh2cWJvNVYtWDRxbVFVc1BBaG9GdGlpMVdjMm1vRnluUkdH?oc=5",
+      "provider": "The Manila Times",
+      "publishedAt": "2026-12-17T05:24:12.000Z",
+      "recordedAt": null,
+      "topic": "Australia severe weather",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -1996,6 +2212,30 @@
       "license": "Source link only; permission required for footage"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR0ZQbngza1V1alpiWFM2UkQ4M3pGaU9VSzU4b0xHQWVZUm9uSHAtZjBJN0RyNlZpTWROQnE0eXdQN1I2Q0tfcUNMUmhmUlZOS2J3X2xtbURrU0Y1YlQ4Y2NHa3NlSTlSNWNRZnVpZEdOaHJ0dndIenpzT01MbkdHb2xRWFdFNEdKUlBtNnp5VXdJTklh?oc=5",
+      "title": "How Suncorp’s Disaster Management Centre drives earlier action - Suncorp Group",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQR0ZQbngza1V1alpiWFM2UkQ4M3pGaU9VSzU4b0xHQWVZUm9uSHAtZjBJN0RyNlZpTWROQnE0eXdQN1I2Q0tfcUNMUmhmUlZOS2J3X2xtbURrU0Y1YlQ4Y2NHa3NlSTlSNWNRZnVpZEdOaHJ0dndIenpzT01MbkdHb2xRWFdFNEdKUlBtNnp5VXdJTklh?oc=5",
+      "provider": "Suncorp Group",
+      "publishedAt": "2026-12-17T01:20:29.000Z",
+      "recordedAt": null,
+      "topic": "Australia severe weather",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeUF0YjlxUUswVUtZZDVfNnNJakswSGdnaVJwNGRIc1pCdnc2YzRJc3ltcm1BZHVZdXM3ZlNMR3dmOVgzNTAxRzdobzVSN1BhMWtwVV9mMy1EcUNGNF9pMTRYcGlrU2lSRkFBM3gxTl9vT1BaMXJlV3hBNFl3MUtSYVY2WGxGdWtSc0dxNk1OV2RHWWV6dkFqWlZ4VlRuQlRvdzI3UlprTXl2czFfclZvMHlodW85M2JrMERkSTZIRVBjSDVQY0JIbmpKczZLaU8z?oc=5",
+      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeUF0YjlxUUswVUtZZDVfNnNJakswSGdnaVJwNGRIc1pCdnc2YzRJc3ltcm1BZHVZdXM3ZlNMR3dmOVgzNTAxRzdobzVSN1BhMWtwVV9mMy1EcUNGNF9pMTRYcGlrU2lSRkFBM3gxTl9vT1BaMXJlV3hBNFl3MUtSYVY2WGxGdWtSc0dxNk1OV2RHWWV6dkFqWlZ4VlRuQlRvdzI3UlprTXl2czFfclZvMHlodW85M2JrMERkSTZIRVBjSDVQY0JIbmpKczZLaU8z?oc=5",
+      "provider": "The Guardian",
+      "publishedAt": "2026-12-16T23:09:00.000Z",
+      "recordedAt": null,
+      "topic": "Australia severe weather",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmN4VXNZT1B0SFFHRk9RZ0JCOTVNcGw3Q3M4QnJ2REEwOTU2eUJfUmF2SzZ2RTNNblBmeG1ILU15ZGxzV3R0M0lGT2pzZ1JJNkY3LTFlX3Bqdk1JZm9ZbFFPNHRNSGk5VU5WeTBSamFfd042QnJkdXV2Rnk2S1gySkt6c3RHMm1xZHVEdVJzN0Jxak5IMUZCekxNb2Z6RUlqZGRNMTBvRVFUbmlHQzBnUw?oc=5",
       "title": "Saskatchewan's June storms among Canada's top 2026 weather stories - SaskToday.ca",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNmN4VXNZT1B0SFFHRk9RZ0JCOTVNcGw3Q3M4QnJ2REEwOTU2eUJfUmF2SzZ2RTNNblBmeG1ILU15ZGxzV3R0M0lGT2pzZ1JJNkY3LTFlX3Bqdk1JZm9ZbFFPNHRNSGk5VU5WeTBSamFfd042QnJkdXV2Rnk2S1gySkt6c3RHMm1xZHVEdVJzN0Jxak5IMUZCekxNb2Z6RUlqZGRNMTBvRVFUbmlHQzBnUw?oc=5",
@@ -2015,18 +2255,6 @@
       "publishedAt": "2026-12-16T21:26:59.000Z",
       "recordedAt": null,
       "topic": "NASA earth science weather",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDNFei0zNGRpNXpSWFVXelljMThEX0lrVWtXVjUtTmd0dG9JWHNzQWgwdzh1aUtXc29XbXRqenlyR1VOZzVnTVVGbjZMSE1JVktzNVo2VkpDeGl2cGNobTRqT3lkOEN3QW9hbkU3cmV1LXBqMHRZZFB0LXdCOC1IZ0JRYnRuTm1iaUJLRElvMU9KVUpsMEt1YWNhcE1qQQ?oc=5",
-      "title": "NOAA fills network gaps with private-sector radars - lehighacrescitizen.com",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDNFei0zNGRpNXpSWFVXelljMThEX0lrVWtXVjUtTmd0dG9JWHNzQWgwdzh1aUtXc29XbXRqenlyR1VOZzVnTVVGbjZMSE1JVktzNVo2VkpDeGl2cGNobTRqT3lkOEN3QW9hbkU3cmV1LXBqMHRZZFB0LXdCOC1IZ0JRYnRuTm1iaUJLRElvMU9KVUpsMEt1YWNhcE1qQQ?oc=5",
-      "provider": "lehighacrescitizen.com",
-      "publishedAt": "2026-12-16T21:01:04.000Z",
-      "recordedAt": null,
-      "topic": "NOAA hurricane storm",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -2081,7 +2309,7 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS2d1bXlILWw4VlJlZ1JiN2xNWmlZN0dNYnliVW9uaEl1VnUyZTRkeHVtT2gtUWxkc3AtV0ozRjRiNnNGcTNNYXpEM2hscmNLLUpHaHRkbWI4cjV3eE5OZjdaNXBkNG1kUEx1eXVuWDdrNTlCSXBVaGgyZTd3MjBVTDh2RkQ4MmRERXF6eHNVRk5tUQ?oc=5",
-      "title": "The weather outside could get frightful: Christmas Eve storm could snarl holiday travel - The Boston Globe",
+      "title": "Christmas Eve storm could bring heavy rain, gusty winds to New England, snarl holiday travel - The Boston Globe",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS2d1bXlILWw4VlJlZ1JiN2xNWmlZN0dNYnliVW9uaEl1VnUyZTRkeHVtT2gtUWxkc3AtV0ozRjRiNnNGcTNNYXpEM2hscmNLLUpHaHRkbWI4cjV3eE5OZjdaNXBkNG1kUEx1eXVuWDdrNTlCSXBVaGgyZTd3MjBVTDh2RkQ4MmRERXF6eHNVRk5tUQ?oc=5",
       "provider": "The Boston Globe",
       "publishedAt": "2026-12-16T17:39:00.000Z",
@@ -2128,6 +2356,18 @@
       "license": "Source link only; permission required for footage"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVl9zZ0JLNUJiRWJRQ01iRTgxLXlTNm9sbVh6N2wzeUNhYlJDLVo2YUhKTERKQXFibFZ2OHl0RDVGZ0FLcVQtVWZYVnZGLXg1R0V6MFVkNkRUOVZIX2lKNlFIUzlueFl2VUpMQUUxZ0E5M2pyNDdxdnhLU3lVeGZoc3F4UVJYSkpmQTM3QVpJcFFlUTVPVmJMUy0tYVBKbk5qRUNUc3hzMkJxNFdXWmhiVnAyLU95MkJ1cTUyOXJBUmVxQQ?oc=5",
+      "title": "Extreme weather in Canada 2026.. Devastating fires, record rainfall, and unprecedented snow - arabcanadanews.ca",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVl9zZ0JLNUJiRWJRQ01iRTgxLXlTNm9sbVh6N2wzeUNhYlJDLVo2YUhKTERKQXFibFZ2OHl0RDVGZ0FLcVQtVWZYVnZGLXg1R0V6MFVkNkRUOVZIX2lKNlFIUzlueFl2VUpMQUUxZ0E5M2pyNDdxdnhLU3lVeGZoc3F4UVJYSkpmQTM3QVpJcFFlUTVPVmJMUy0tYVBKbk5qRUNUc3hzMkJxNFdXWmhiVnAyLU95MkJ1cTUyOXJBUmVxQQ?oc=5",
+      "provider": "arabcanadanews.ca",
+      "publishedAt": "2026-12-16T15:34:41.000Z",
+      "recordedAt": null,
+      "topic": "Canada severe weather",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOODUtTEt2dGJ5a2luTjJqUVlKSXF4RktCTEdQbE9xWno3dWdTNnY4SWtZanRNcGhSNTZndFQ0RGZEZ0UydkZzVFhoQVNQcnZqZDNsM05lbzFoRkNVM1BFUG1SYWMzek4tVkJUcHJaSGhtZERiU01RSlpFeV9qWXpNbklYdUhoejRYTjBFbjNOelNxUExRWUp5QVN3X1JFbjIwRS1MSndvN1pmTDljYzh5SjRRSXF2Zw?oc=5",
       "title": "SMU study uncovers thousands of previously undetected earthquakes north of PR - San Juan Daily Star",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOODUtTEt2dGJ5a2luTjJqUVlKSXF4RktCTEdQbE9xWno3dWdTNnY4SWtZanRNcGhSNTZndFQ0RGZEZ0UydkZzVFhoQVNQcnZqZDNsM05lbzFoRkNVM1BFUG1SYWMzek4tVkJUcHJaSGhtZERiU01RSlpFeV9qWXpNbklYdUhoejRYTjBFbjNOelNxUExRWUp5QVN3X1JFbjIwRS1MSndvN1pmTDljYzh5SjRRSXF2Zw?oc=5",
@@ -2135,18 +2375,6 @@
       "publishedAt": "2026-12-16T14:38:48.000Z",
       "recordedAt": null,
       "topic": "USGS earthquake tsunami",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kRXRNRnFaRVdYZG9ndE1uMGdIdWNPZFhodDdYVjYwRFdsUHRFM3c1dEs1RUtIVVhoS3RIQ2ZWRmJBQy1hODZNeFJWUWRocDNyOXJ0YVhwWGVTOUdwSlQxWTNpVUJ5a2l2MGRBVXFybUFreFVXOHVLaWo5SjI?oc=5",
-      "title": "The best images of 2026 from weather.com - AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kRXRNRnFaRVdYZG9ndE1uMGdIdWNPZFhodDdYVjYwRFdsUHRFM3c1dEs1RUtIVVhoS3RIQ2ZWRmJBQy1hODZNeFJWUWRocDNyOXJ0YVhwWGVTOUdwSlQxWTNpVUJ5a2l2MGRBVXFybUFreFVXOHVLaWo5SjI?oc=5",
-      "provider": "AOL.com",
-      "publishedAt": "2026-12-16T14:16:41.000Z",
-      "recordedAt": null,
-      "topic": "UK flooding storm",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -2171,18 +2399,6 @@
       "publishedAt": "2026-12-16T12:37:18.000Z",
       "recordedAt": null,
       "topic": "NOAA hurricane storm",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXNoLUtLOEN1S0hQRWxGZy1xN1U2YzMySzJVRFJhMVNCUGtjd0FyUjc4RFI1ZEdQVEk1QWk1M0NVT2wyVGFLTUlCYU5KNHRBeGFZNDA4a2ZBcjdKYnhkY2pJTjRfU0FJaGhZUUxoVzVrR29NR3ZzbFhFSWRTNFBBeGJrQ1dRTy1oaVd6WHF4M181WHBhbUI2MDVKMnVFOUdHNmstTw?oc=5",
-      "title": "Will you have a white Christmas? See the latest forecast - AccuWeather",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXNoLUtLOEN1S0hQRWxGZy1xN1U2YzMySzJVRFJhMVNCUGtjd0FyUjc4RFI1ZEdQVEk1QWk1M0NVT2wyVGFLTUlCYU5KNHRBeGFZNDA4a2ZBcjdKYnhkY2pJTjRfU0FJaGhZUUxoVzVrR29NR3ZzbFhFSWRTNFBBeGJrQ1dRTy1oaVd6WHF4M181WHBhbUI2MDVKMnVFOUdHNmstTw?oc=5",
-      "provider": "AccuWeather",
-      "publishedAt": "2026-12-16T12:15:06.000Z",
-      "recordedAt": null,
-      "topic": "US weather storm forecast",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -2243,18 +2459,6 @@
       "publishedAt": "2026-12-16T10:55:08.000Z",
       "recordedAt": null,
       "topic": "Canada severe weather",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVWpzSTN2aTVfTkNwUjY3MEZ1SENwemtidW81VE03TW1teFFTNWt0QUJPVFJ3MmVtNEVWOXZ4Z016eEN3ejJzNl9JVWphOFVDaEkxUlFQYkZoT0VQU1lIcUdZUmVSQ3FoQ0NCVVlaNjhranJaVVFRSmNzTUljTS1pNWVhRQ?oc=5",
-      "title": "State of the Climate 2026: Australia's land and oceans continue to warm, increasing fire and extreme weather risks - CSIRO",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVWpzSTN2aTVfTkNwUjY3MEZ1SENwemtidW81VE03TW1teFFTNWt0QUJPVFJ3MmVtNEVWOXZ4Z016eEN3ejJzNl9JVWphOFVDaEkxUlFQYkZoT0VQU1lIcUdZUmVSQ3FoQ0NCVVlaNjhranJaVVFRSmNzTUljTS1pNWVhRQ?oc=5",
-      "provider": "CSIRO",
-      "publishedAt": "2026-12-16T10:38:57.000Z",
-      "recordedAt": null,
-      "topic": "Australia severe weather",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -2344,18 +2548,6 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uUFViNmVWUVFlaHE2SGJfMm5IdXRPZUgyQnpFclhXMTRWQ1FFVUx0U2dBblZOcGM0T3NlemxaMzlzM1QzSkdBbFRFd29PaXJsaWdjcnpvdFZLUEN1VlE?oc=5",
-      "title": "Life still a nightmare years after flood, say Suffolk couple - BBC",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uUFViNmVWUVFlaHE2SGJfMm5IdXRPZUgyQnpFclhXMTRWQ1FFVUx0U2dBblZOcGM0T3NlemxaMzlzM1QzSkdBbFRFd29PaXJsaWdjcnpvdFZLUEN1VlE?oc=5",
-      "provider": "BBC",
-      "publishedAt": "2026-12-16T07:13:09.000Z",
-      "recordedAt": null,
-      "topic": "UK flooding storm",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOblZjNVFQQjVqOFJMOWc4Y1hSdkE1akQ3T1RjcmJ1ak82RWtTS1h5ZlpNUmNuZ2xfdmxIVFNSZlUwVlU1MHRtT282X3BKWDJ2OTczbC1tdUp3Vm5mTkk0dVdTa19ENF95Rl9TaDd2bm1YMHJPNHh3bTJFbjNfZHFDaDYyMlJwZVQ2RDdac0VTdU9YRWVtOXRGUU44V29QTVQyblRNMTIxZV83UVJKeGhEVzk0QmhBWXBiaWFTSEhWQXFQdnBOR05fYi02QXFFQ0pYV2R6Vg?oc=5",
       "title": "Flood death toll in central Europe rises to 14 as rescue operations continue in Romania - PressTV",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOblZjNVFQQjVqOFJMOWc4Y1hSdkE1akQ3T1RjcmJ1ak82RWtTS1h5ZlpNUmNuZ2xfdmxIVFNSZlUwVlU1MHRtT282X3BKWDJ2OTczbC1tdUp3Vm5mTkk0dVdTa19ENF95Rl9TaDd2bm1YMHJPNHh3bTJFbjNfZHFDaDYyMlJwZVQ2RDdac0VTdU9YRWVtOXRGUU44V29QTVQyblRNMTIxZV83UVJKeGhEVzk0QmhBWXBiaWFTSEhWQXFQdnBOR05fYi02QXFFQ0pYV2R6Vg?oc=5",
@@ -2404,18 +2596,6 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcDZSMEJTU2MzRE1DWUpxN0FTakRlaTJyT3pVMXdRYUs0NjFTVFBJSEQzWTl6MlIzbHJKb3l2Mi1nbW50QmJSZnZTU0UxclRhbjdOdko3Q2lwVVNYNjhxV1Y0bUlQLU9GVkIzOUlueWFDa1hXc3Q1cm1nYkVBMFNxWEdHcFQzS0RDQTg0YWlPc1lYbFB4NDEzaG5RTVJYc3Fwd3FUR1FSc2xUS0VmM01wSjZB0gG3AUFVX3lxTE43LVlDMURVSmh5S2JNbEZrdXFBbHc5VngyRjhpcmJGM095bF9xYU5MS1FsdHdwNi1TeC1lS3B1eUZmVHJhQWRSTFBldUkyY1p0VHhEYUIzSUhpWXAwUXJqN2s0bnp5czA4eVUyZnVWTGlYeTA1bmFsaDFzdkNOSmFUMUd4b1RjclJsY05Ydm1wSU9xRlRJNjdtR21MUkY4LXdDZnVScDRHbjNYT2t0eGhoX1o3WThyZw?oc=5",
-      "title": "Powerful Christmas week storm threatens travel across 35 states with heavy rain, severe weather or snow - FOX Weather",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcDZSMEJTU2MzRE1DWUpxN0FTakRlaTJyT3pVMXdRYUs0NjFTVFBJSEQzWTl6MlIzbHJKb3l2Mi1nbW50QmJSZnZTU0UxclRhbjdOdko3Q2lwVVNYNjhxV1Y0bUlQLU9GVkIzOUlueWFDa1hXc3Q1cm1nYkVBMFNxWEdHcFQzS0RDQTg0YWlPc1lYbFB4NDEzaG5RTVJYc3Fwd3FUR1FSc2xUS0VmM01wSjZB0gG3AUFVX3lxTE43LVlDMURVSmh5S2JNbEZrdXFBbHc5VngyRjhpcmJGM095bF9xYU5MS1FsdHdwNi1TeC1lS3B1eUZmVHJhQWRSTFBldUkyY1p0VHhEYUIzSUhpWXAwUXJqN2s0bnp5czA4eVUyZnVWTGlYeTA1bmFsaDFzdkNOSmFUMUd4b1RjclJsY05Ydm1wSU9xRlRJNjdtR21MUkY4LXdDZnVScDRHbjNYT2t0eGhoX1o3WThyZw?oc=5",
-      "provider": "FOX Weather",
-      "publishedAt": "2026-12-16T01:56:00.000Z",
-      "recordedAt": null,
-      "topic": "US weather storm forecast",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkxFbVdnVm5rc2g5eEhkSnV4YmtBRWxHQWxBMXprdUVnaXQ4dG5STm1ERkxUZG1uTjFQSFZQeklkai1CWUJER0NrNGZvQlBzLUQzSExCd0tuVkE1Z2g3SUIwSE9HeERiTnZreWEtTDR2VkV4U1dIUXVucGZUa1Q4RURKQzB2dUFxbUkw?oc=5",
       "title": "Magnitude 3.9 Earthquake Shakes Kona - Big Island Video News",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUkxFbVdnVm5rc2g5eEhkSnV4YmtBRWxHQWxBMXprdUVnaXQ4dG5STm1ERkxUZG1uTjFQSFZQeklkai1CWUJER0NrNGZvQlBzLUQzSExCd0tuVkE1Z2g3SUIwSE9HeERiTnZreWEtTDR2VkV4U1dIUXVucGZUa1Q4RURKQzB2dUFxbUkw?oc=5",
@@ -2423,18 +2603,6 @@
       "publishedAt": "2026-12-16T01:47:55.000Z",
       "recordedAt": null,
       "topic": "USGS earthquake tsunami",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOHg3aXFLdTVCVHlnMV9BcG95OVZqNkRJeXc0WGNoY2U5XzFDUUJSbi1RY2d4aTcwOFVodkx2SVE4SnlCWHNpWXJSYmJMRUh6eTZKNkFsdFZ5RUNZMlJsVndzSVlMX1BHSnZlcFIxTEYtUmxubFcxNFVuel9qc0RMZDBnWFNrRlBkYjdQNFp1dFcyeFN1ZVRlVHlqd09ZNWNKeVkzRGc5ekZtSnFlZnhJa253SGM3ZXR3eXJjSGxDRWNJMEk5WVozeUhORdIB2wFBVV95cUxOQnVpZ3M5bktVVzJ0VURBTXozZnZKODk0Tk1udy1RZzhFR0lYNXExM0wtaElyYXdMdE1oNlBCZlZQTUZmTkVPMzlFY2pWczFPMzdjY1VVaDV1aFZVbzhIcHVKZHNVbXVJaWJtNHdwMlRXeGFHdUQyRlNOaUJOb05IU0RpYnJ6SFE2V0NJNlJ5M3dhRy0zUHVGa1Z6RlZ6cklTbzdvYk1hclNwM0lzVmRwZkMwZ3RzY3JqYThxcGFtTEQ4dUVLUnpWZENOREJNRVA4dlNYY2VQTXREbU0?oc=5",
-      "title": "El Niño: King Tides, Record Ocean Temperatures, and Big Swells on CA's Coast - Surfrider Foundation",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOHg3aXFLdTVCVHlnMV9BcG95OVZqNkRJeXc0WGNoY2U5XzFDUUJSbi1RY2d4aTcwOFVodkx2SVE4SnlCWHNpWXJSYmJMRUh6eTZKNkFsdFZ5RUNZMlJsVndzSVlMX1BHSnZlcFIxTEYtUmxubFcxNFVuel9qc0RMZDBnWFNrRlBkYjdQNFp1dFcyeFN1ZVRlVHlqd09ZNWNKeVkzRGc5ekZtSnFlZnhJa253SGM3ZXR3eXJjSGxDRWNJMEk5WVozeUhORdIB2wFBVV95cUxOQnVpZ3M5bktVVzJ0VURBTXozZnZKODk0Tk1udy1RZzhFR0lYNXExM0wtaElyYXdMdE1oNlBCZlZQTUZmTkVPMzlFY2pWczFPMzdjY1VVaDV1aFZVbzhIcHVKZHNVbXVJaWJtNHdwMlRXeGFHdUQyRlNOaUJOb05IU0RpYnJ6SFE2V0NJNlJ5M3dhRy0zUHVGa1Z6RlZ6cklTbzdvYk1hclNwM0lzVmRwZkMwZ3RzY3JqYThxcGFtTEQ4dUVLUnpWZENOREJNRVA4dlNYY2VQTXREbU0?oc=5",
-      "provider": "Surfrider Foundation",
-      "publishedAt": "2026-12-16T00:56:30.000Z",
-      "recordedAt": null,
-      "topic": "California coastal waves storm",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -2459,18 +2627,6 @@
       "publishedAt": "2026-12-15T22:49:23.000Z",
       "recordedAt": null,
       "topic": "Canada severe weather",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDlERVZjS0UxcWpmYnpEbmhwR05pUHFYUklLYjNiZ0tMWlhPRFBYbGpEVzkydXhyb21YWmlkTGpuYURXQXRSQ3VpNzdJQ1NqUnJPbHRpbmhoYTB5SVEyTkppMzR1bG1lSklDRmVZMkgzTFdmYWxvRk9NUVYtZHZ1VGVFNnd2dXVZeTJXcmQyQng3RmUwTm5VWE1Lb2c?oc=5",
-      "title": "Early Christmas travel weather outlook across the US - The Weather Channel",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDlERVZjS0UxcWpmYnpEbmhwR05pUHFYUklLYjNiZ0tMWlhPRFBYbGpEVzkydXhyb21YWmlkTGpuYURXQXRSQ3VpNzdJQ1NqUnJPbHRpbmhoYTB5SVEyTkppMzR1bG1lSklDRmVZMkgzTFdmYWxvRk9NUVYtZHZ1VGVFNnd2dXVZeTJXcmQyQng3RmUwTm5VWE1Lb2c?oc=5",
-      "provider": "The Weather Channel",
-      "publishedAt": "2026-12-15T22:38:38.000Z",
-      "recordedAt": null,
-      "topic": "US weather storm forecast",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -2524,18 +2680,6 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUWJQNGhtb2tHOS1vanltcVVEMTBpejVPMkZ3N1pvLURKLW56c2lVVDhJYk9nd1ctek15OVNoUzhrWExFQV9DVG1JVVloMTFzSEsxcU5JV2ZCa3hnZl9pbkpVVzFaN0w1c053bEhXWHNEb3g5ZjZIV0Z4WUFadllqb2ozeWhlRnJYWmpfeHR4dHRGNGF6VGFKN013ZFUxZDdaVzg1OWhKTkUydkw1VG5wUVRuVkJPV0tldVE?oc=5",
-      "title": "You can add your name to NASA's Dragonfly mission to Saturn's moon, Titan — Here's how - Gulf Coast News and Weather",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUWJQNGhtb2tHOS1vanltcVVEMTBpejVPMkZ3N1pvLURKLW56c2lVVDhJYk9nd1ctek15OVNoUzhrWExFQV9DVG1JVVloMTFzSEsxcU5JV2ZCa3hnZl9pbkpVVzFaN0w1c053bEhXWHNEb3g5ZjZIV0Z4WUFadllqb2ozeWhlRnJYWmpfeHR4dHRGNGF6VGFKN013ZFUxZDdaVzg1OWhKTkUydkw1VG5wUVRuVkJPV0tldVE?oc=5",
-      "provider": "Gulf Coast News and Weather",
-      "publishedAt": "2026-12-15T21:06:00.000Z",
-      "recordedAt": null,
-      "topic": "NASA earth science weather",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95R2poc183WktYNTlLUXo3UGdfV0JRM1BseUZCNkZWUlEzd29hdl9QYWdBYjZObWlzLW9LNndQVWtvQVF1VnEycUp3Yk8yUGljTEMyY0ptMHRGa0hwT0E3d19oTnhPZl9vTWNKY2RoLWZuekU?oc=5",
       "title": "El Niño bodes winter risk for homebuilders, from floods to delays - HousingWire",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95R2poc183WktYNTlLUXo3UGdfV0JRM1BseUZCNkZWUlEzd29hdl9QYWdBYjZObWlzLW9LNndQVWtvQVF1VnEycUp3Yk8yUGljTEMyY0ptMHRGa0hwT0E3d19oTnhPZl9vTWNKY2RoLWZuekU?oc=5",
@@ -2543,18 +2687,6 @@
       "publishedAt": "2026-12-15T20:44:29.000Z",
       "recordedAt": null,
       "topic": "NOAA hurricane storm",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb3NLc3ZYaTVONU5Dd09qTGtEWmdDcjZrdnljUTdzN1NWdVZmRVJGU1VmdmFZUE9PN1pnVmNlS3ZRZVNtajZrdjY0bDBWc250akN0TWI0cHlLblhRYUk5MnpqdW1XRHIzZUVhMkhJZHE5aWd2MHU4RHVVeHVzWlNtMVB2UTZxaFdkNnJpMnV6UzZKODVoZXBNMDQ5TDR6SGRJRHRldEVod0tPTU5pc2FxMUgyWXN2LVZNOWJZVU5PbWFXOGdjSUM0?oc=5",
-      "title": "July 1 flooding in Ottawa ranks among Environment Canada’s top weather stories of 2026 - CTV News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb3NLc3ZYaTVONU5Dd09qTGtEWmdDcjZrdnljUTdzN1NWdVZmRVJGU1VmdmFZUE9PN1pnVmNlS3ZRZVNtajZrdjY0bDBWc250akN0TWI0cHlLblhRYUk5MnpqdW1XRHIzZUVhMkhJZHE5aWd2MHU4RHVVeHVzWlNtMVB2UTZxaFdkNnJpMnV6UzZKODVoZXBNMDQ5TDR6SGRJRHRldEVod0tPTU5pc2FxMUgyWXN2LVZNOWJZVU5PbWFXOGdjSUM0?oc=5",
-      "provider": "CTV News",
-      "publishedAt": "2026-12-15T20:40:15.000Z",
-      "recordedAt": null,
-      "topic": "Canada severe weather",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -2716,18 +2848,6 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdmstNFRMX1IzQXZHaWlMUFdhdWM3VXF2TXZvWUNRMXJBR2VYbE0xNVVwUXUzeDFtXzFqS0RMR0QzOWRvZEF5cS1USS1vRnlKaUlEN3RWRXM2TmJSOVJua1pUTXdRcGozQi1TLXZBUDR4a3RfY09ON01QRjBKdzMxVHRfcnhlOUkwR1JENmxXcE5lQ1lZUFhFSk85X1FteGV2M3ItTkc3djVxYTYwNENORFNac3czSTRsODFxWTF3WElCSF90S0pqY2hoRDI?oc=5",
-      "title": "Year-Ender 2026: Extreme weather and climate events that shook the world in 2026 | In Pics - WION",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdmstNFRMX1IzQXZHaWlMUFdhdWM3VXF2TXZvWUNRMXJBR2VYbE0xNVVwUXUzeDFtXzFqS0RMR0QzOWRvZEF5cS1USS1vRnlKaUlEN3RWRXM2TmJSOVJua1pUTXdRcGozQi1TLXZBUDR4a3RfY09ON01QRjBKdzMxVHRfcnhlOUkwR1JENmxXcE5lQ1lZUFhFSk85X1FteGV2M3ItTkc3djVxYTYwNENORFNac3czSTRsODFxWTF3WElCSF90S0pqY2hoRDI?oc=5",
-      "provider": "WION",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "recordedAt": null,
-      "topic": "Australia severe weather",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNak85aTc4VUtyeUZybGM5dV9WMGNoVUp2N1dQVk14RVZxUG5ZWTZLZDJzaWltSXJ1MGc3SlphQmx5VWp2SWhfamFfRnNSMDlqMmJ4T25OeTFuTU10RXVFemRjNmphQms1QkZ6clNwRDA0dS1DNmhhaUNTdW1YMEdKUzVEdXJrUnFYWW1Ham1QZHBJM1Q4WW1neXpOUnBpbHNzdmlaSDhuRHN2SFFfV0ZOWHRPOE5LWllublh0eEVRTEl2TkpjdmpNdXVZUXdUMlJ0VV9WTjF6WDdnM3BOQ0JuU05rMUMzQU5fT0tMZWlRc0JsSHZYNWNaTQ?oc=5",
       "title": "King tides are returning to California for Christmas – here’s how El Niño, storms and sea-level rise combine to supercharge the damage - The Conversation",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNak85aTc4VUtyeUZybGM5dV9WMGNoVUp2N1dQVk14RVZxUG5ZWTZLZDJzaWltSXJ1MGc3SlphQmx5VWp2SWhfamFfRnNSMDlqMmJ4T25OeTFuTU10RXVFemRjNmphQms1QkZ6clNwRDA0dS1DNmhhaUNTdW1YMEdKUzVEdXJrUnFYWW1Ham1QZHBJM1Q4WW1neXpOUnBpbHNzdmlaSDhuRHN2SFFfV0ZOWHRPOE5LWllublh0eEVRTEl2TkpjdmpNdXVZUXdUMlJ0VV9WTjF6WDdnM3BOQ0JuU05rMUMzQU5fT0tMZWlRc0JsSHZYNWNaTQ?oc=5",
@@ -2740,6 +2860,18 @@
       "license": "Source link only; permission required for footage"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53aXpvaXZ6dkt1ektqUGd0ZnB5N1FPU1Q3eXhOTjNOMHlKeWZwdVBxVTlSMTdQdnlveEJZSVRobkZ5Q05Xb0JnMjhiNVp2OGVDX1VabkpDZHQ2LTlWYW5CbGk4SFpBR2tVWE1lNmgyeU85OFIyb3ln?oc=5",
+      "title": "Powerful US Storm Brings Flooding Tornadoes and Midwest Snow - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53aXpvaXZ6dkt1ektqUGd0ZnB5N1FPU1Q3eXhOTjNOMHlKeWZwdVBxVTlSMTdQdnlveEJZSVRobkZ5Q05Xb0JnMjhiNVp2OGVDX1VabkpDZHQ2LTlWYW5CbGk4SFpBR2tVWE1lNmgyeU85OFIyb3ln?oc=5",
+      "provider": "Demokratis.co.id",
+      "publishedAt": "2026-12-15T13:18:12.000Z",
+      "recordedAt": null,
+      "topic": "UK flooding storm",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeTRIbEtIUkdqRFMtVE9HTFZGY2ljeE1IcE9ZeVdpbTk3eGd1Z1RhaGtJUUVwWk9mekxmRXNhcndCaFlTemlWQmU4UFY2OHRJbVNQdzNtM2RDRGN0QThlUnJoNWg5VndzVFhDd1l5UGR0blZMb2NiRHp3cGV0THlMM0VudTdIV21JdlZmMXRZXzhiNjJkank2TjM0SWhLV2h3RlM1OTdfdG1mZHZfR3lhTHZ6a2JYZw?oc=5",
       "title": "Polar vortex prepares for fluctuations, warning of early cold air wave - Laodong.vn",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeTRIbEtIUkdqRFMtVE9HTFZGY2ljeE1IcE9ZeVdpbTk3eGd1Z1RhaGtJUUVwWk9mekxmRXNhcndCaFlTemlWQmU4UFY2OHRJbVNQdzNtM2RDRGN0QThlUnJoNWg5VndzVFhDd1l5UGR0blZMb2NiRHp3cGV0THlMM0VudTdIV21JdlZmMXRZXzhiNjJkank2TjM0SWhLV2h3RlM1OTdfdG1mZHZfR3lhTHZ6a2JYZw?oc=5",
@@ -2747,18 +2879,6 @@
       "publishedAt": "2026-12-15T13:00:00.000Z",
       "recordedAt": null,
       "topic": "polar vortex winter North America",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10WTZaT1hHNWtRUVV5UV8xa3QzUmk0azNZT2theW1Zd05vdnV6MUJUN0ZmSUhBM252TUlhRHdBTVBTX3h2R0ZpaHN3cWdkM2Jtc0Mxb2xrWmtaSjM3SHJkNnkyX0VPUkNaT0pIUDlaTWZ5V3M1b2c?oc=5",
-      "title": "Eastern Storm Brings Flooding Rain and Snow to Florida and Northeast - Limapagi",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10WTZaT1hHNWtRUVV5UV8xa3QzUmk0azNZT2theW1Zd05vdnV6MUJUN0ZmSUhBM252TUlhRHdBTVBTX3h2R0ZpaHN3cWdkM2Jtc0Mxb2xrWmtaSjM3SHJkNnkyX0VPUkNaT0pIUDlaTWZ5V3M1b2c?oc=5",
-      "provider": "Limapagi",
-      "publishedAt": "2026-12-15T12:26:46.000Z",
-      "recordedAt": null,
-      "topic": "UK flooding storm",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -2800,18 +2920,6 @@
       "license": "Source link only; permission required for footage"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUwxSmdtSmZiRzVOYm5PeEpJamFITGZlM3gtM285eklfVDBJbVNYTWhTV0p3R09aeEgyeXF1WjUtVk5NVS10emdhZ0VIVDVxbUl2OEhDTXN5RVA2M3Z3dGNHbmpTTHdqaW40c1lGUWYzRjVzV2xDdzA5WWNMbmtlT3o2T25GdVVlVFhzbG1PNEJzdHpxVms0U3ZDeVVWeWZUdDNKbFh4WFZNVEpVWHlB?oc=5",
-      "title": "Winter Solstice 2026: Exact Time of the First Day of Winter on Dec. 21 (US and UK) - Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLUwxSmdtSmZiRzVOYm5PeEpJamFITGZlM3gtM285eklfVDBJbVNYTWhTV0p3R09aeEgyeXF1WjUtVk5NVS10emdhZ0VIVDVxbUl2OEhDTXN5RVA2M3Z3dGNHbmpTTHdqaW40c1lGUWYzRjVzV2xDdzA5WWNMbmtlT3o2T25GdVVlVFhzbG1PNEJzdHpxVms0U3ZDeVVWeWZUdDNKbFh4WFZNVEpVWHlB?oc=5",
-      "provider": "Around Prague",
-      "publishedAt": "2026-12-15T09:00:06.000Z",
-      "recordedAt": null,
-      "topic": "polar vortex winter North America",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOGFkQzhkc3NaUHBCUkx6TjVCWnAxdnpOTVg0LURPVmlGa2w2U1JIZUZ0cTk5Z29GWmJ4UXk2eTJVRjA3LUJzczhzOHpRczFxVE5JMmloY0VnZ2tyZmpjRkwySWZhcFBPU0JxS1k0RHRERkxhYkVveFBJVDdGYXQweGVJZkdxSUptQWh3Yi1jRTlKYXJCMUxlUS01NE10S1Y2MzBsa3pXaWh3R3NhS08zRlBsWDQtcUlaZWc4QzMyejgxQXl0?oc=5",
       "title": "Sydney storms: Severe thunderstorms close roads, knock out power for thousands - Nine.com.au",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOGFkQzhkc3NaUHBCUkx6TjVCWnAxdnpOTVg0LURPVmlGa2w2U1JIZUZ0cTk5Z29GWmJ4UXk2eTJVRjA3LUJzczhzOHpRczFxVE5JMmloY0VnZ2tyZmpjRkwySWZhcFBPU0JxS1k0RHRERkxhYkVveFBJVDdGYXQweGVJZkdxSUptQWh3Yi1jRTlKYXJCMUxlUS01NE10S1Y2MzBsa3pXaWh3R3NhS08zRlBsWDQtcUlaZWc4QzMyejgxQXl0?oc=5",
@@ -2819,6 +2927,30 @@
       "publishedAt": "2026-12-15T08:17:33.000Z",
       "recordedAt": null,
       "topic": "Australia severe weather",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uXy04a2t5aWJueWl1RGh0NFA3akZqVGs4Mmw3clZEWTdjMjYtUDZHazljWHg5THRqQVgyV0FyWjZzdGF4d2E3LVRTQUJ1Ri0za1NtcUs3d0k3Q2pGNnlRLXZGdE5mTTRyX3NhbXpRNnMya1lpZDFhejJB?oc=5",
+      "title": "State of the Climate 2026 report | The Bureau of Meteorology - The Bureau of Meteorology",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uXy04a2t5aWJueWl1RGh0NFA3akZqVGs4Mmw3clZEWTdjMjYtUDZHazljWHg5THRqQVgyV0FyWjZzdGF4d2E3LVRTQUJ1Ri0za1NtcUs3d0k3Q2pGNnlRLXZGdE5mTTRyX3NhbXpRNnMya1lpZDFhejJB?oc=5",
+      "provider": "The Bureau of Meteorology",
+      "publishedAt": "2026-12-15T05:21:41.000Z",
+      "recordedAt": null,
+      "topic": "Australia severe weather",
+      "image": null,
+      "kind": "News reference",
+      "license": "Source link only; permission required for footage"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkUxZTFkR1ZKV1JoZU9VbUVDdGtxUUlLMDJiVVdOazkzc2g4S1lrenhQbm45Z1ZvNnNXUkN3UTFYMzR2OHhTU1NHV0NiUVFONEJIVjkzRkwzSklxeEpDNGhSSkgxM01yT2dXUEl4Rm5PTnFzaDNqcGZfeGEydVZySTZwT2o0LXAwZjRjWl96V2QtTE9XUll6Sg?oc=5",
+      "title": "El Nino watch: The impacts around the world this week - Newswav",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkUxZTFkR1ZKV1JoZU9VbUVDdGtxUUlLMDJiVVdOazkzc2g4S1lrenhQbm45Z1ZvNnNXUkN3UTFYMzR2OHhTU1NHV0NiUVFONEJIVjkzRkwzSklxeEpDNGhSSkgxM01yT2dXUEl4Rm5PTnFzaDNqcGZfeGEydVZySTZwT2o0LXAwZjRjWl96V2QtTE9XUll6Sg?oc=5",
+      "provider": "Newswav",
+      "publishedAt": "2026-12-15T04:11:00.000Z",
+      "recordedAt": null,
+      "topic": "UK flooding storm",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
@@ -2867,138 +2999,6 @@
       "publishedAt": "2026-12-15T00:44:00.000Z",
       "recordedAt": null,
       "topic": "Australia severe weather",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbzdGV1FHeDJ4QzYxUmNrYW5JdnE1TUxQSkxDclJkNG5ZUHpHWlZIdXRVUmktVnV3Nkp4ZUNsanFHVlRXVlFxUW9sSHd6dXQwTC1JY0YtNXRHeFJaajZrZkcyajVzUkoyc3RXRkJaSVNUdmRUN3lsTFVWeXNiOG4xcTRvSHVTTk1oMFZJbDZUeW5OQlBZc0hnWi1MNGZUYUVkOW5WTzM4Z3o5SUNuaURIMzBucm55SDY4djFsdTJXMDlBamNoemJORw?oc=5",
-      "title": "‘Liz did nothing wrong.’ Family members file civil lawsuit over deadly Tahoe avalanche - capradio.org",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbzdGV1FHeDJ4QzYxUmNrYW5JdnE1TUxQSkxDclJkNG5ZUHpHWlZIdXRVUmktVnV3Nkp4ZUNsanFHVlRXVlFxUW9sSHd6dXQwTC1JY0YtNXRHeFJaajZrZkcyajVzUkoyc3RXRkJaSVNUdmRUN3lsTFVWeXNiOG4xcTRvSHVTTk1oMFZJbDZUeW5OQlBZc0hnWi1MNGZUYUVkOW5WTzM4Z3o5SUNuaURIMzBucm55SDY4djFsdTJXMDlBamNoemJORw?oc=5",
-      "provider": "capradio.org",
-      "publishedAt": "2026-12-15T00:28:14.000Z",
-      "recordedAt": null,
-      "topic": "California snowstorm Sierra Nevada",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTd2RU9SS3dDVWE4TEZxZ0lDYmdzNk93MzZHcXdFYmZ0WUVoMVh0akFtYzQ0QjFEellQSm51cE5iVGs4Q2J0YzU3Yl9FMDJYMkxpUDRzcFNSOWZYZG5rczFuUUFoMXVpV1ZrV2JSaVBxMy1vTVctZi1xRElfQ3RCcU5YT0c?oc=5",
-      "title": "Episode 58 lava fountaining at Kīlauea summit - USGS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaTd2RU9SS3dDVWE4TEZxZ0lDYmdzNk93MzZHcXdFYmZ0WUVoMVh0akFtYzQ0QjFEellQSm51cE5iVGs4Q2J0YzU3Yl9FMDJYMkxpUDRzcFNSOWZYZG5rczFuUUFoMXVpV1ZrV2JSaVBxMy1vTVctZi1xRElfQ3RCcU5YT0c?oc=5",
-      "provider": "USGS (.gov)",
-      "publishedAt": "2026-12-14T23:59:59.000Z",
-      "recordedAt": null,
-      "topic": "volcano eruption USGS",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdEtfMEd3WTVvYV8xMm1hUEdOemlfWldNSGNKcEZNRDh1QThSMFVKcFBMSHRqeVdoaXBsWUhmM25icWhRYVBsN2VkWHFDbTVlYVFMaWR1ZS1DNlNnNXY0M1lfM0Faa1BsbUw2WEZRbDBZYnVIVHJESjB6SEpEZHVYSm1ZcHQ?oc=5",
-      "title": "Episode 58 lava fountaining at Kīlauea summit - USGS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdEtfMEd3WTVvYV8xMm1hUEdOemlfWldNSGNKcEZNRDh1QThSMFVKcFBMSHRqeVdoaXBsWUhmM25icWhRYVBsN2VkWHFDbTVlYVFMaWR1ZS1DNlNnNXY0M1lfM0Faa1BsbUw2WEZRbDBZYnVIVHJESjB6SEpEZHVYSm1ZcHQ?oc=5",
-      "provider": "USGS (.gov)",
-      "publishedAt": "2026-12-14T23:59:59.000Z",
-      "recordedAt": null,
-      "topic": "volcano eruption USGS",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY1JwdGVKaFBNYjdYeUxIaDBoMFdOdUk3dTlfalpzZkFtVThLQXRyZjBlaG91d0F4bnhndTE0UTJQZHo0R0txOVlhUmpTRXo3ZW5NZUU0bF9zMGpPSFg2MWNsSEV2YmJOUld4S2UxTU5UYXhrTFBLcDBUX1R0UmRpclNmOGg?oc=5",
-      "title": "Episode 58 lava fountaining at Kīlauea summit - USGS (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY1JwdGVKaFBNYjdYeUxIaDBoMFdOdUk3dTlfalpzZkFtVThLQXRyZjBlaG91d0F4bnhndTE0UTJQZHo0R0txOVlhUmpTRXo3ZW5NZUU0bF9zMGpPSFg2MWNsSEV2YmJOUld4S2UxTU5UYXhrTFBLcDBUX1R0UmRpclNmOGg?oc=5",
-      "provider": "USGS (.gov)",
-      "publishedAt": "2026-12-14T23:59:59.000Z",
-      "recordedAt": null,
-      "topic": "volcano eruption USGS",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYk9YWFlVZWlDNGZ2TEI1c2FJSG5tbmtNVGhaR05CSk02emx0T25MWjg5THhvX25oTXM1b0R3ajBFVUNNeEh4bC1VeUV6ZDIzVFJHMEllcnk5ZzM5Vm5SbkZmVGVqbXdtNkQ4X2VQTVByRXhzanp0Q3NPeXZXTHdKemtFX2g3SkpZM0E?oc=5",
-      "title": "State of the Climate 2026 highlights extreme weather risks - Energy Source & Distribution",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYk9YWFlVZWlDNGZ2TEI1c2FJSG5tbmtNVGhaR05CSk02emx0T25MWjg5THhvX25oTXM1b0R3ajBFVUNNeEh4bC1VeUV6ZDIzVFJHMEllcnk5ZzM5Vm5SbkZmVGVqbXdtNkQ4X2VQTVByRXhzanp0Q3NPeXZXTHdKemtFX2g3SkpZM0E?oc=5",
-      "provider": "Energy Source & Distribution",
-      "publishedAt": "2026-12-14T23:45:54.000Z",
-      "recordedAt": null,
-      "topic": "Australia severe weather",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeXprNkR0QXdhZW02a2EyT3RleWxlVzNfVVpQQ09pdEs2NnVZdWNjbjhkNnlDeGdJTGlLaEdzWkpfRXJDRzh4ckJKQ3YzNEtmSDF4VHkzNnRRaXRyb2NybE8wcUY2WjUtdTh2WS1BUmtxcUk0U090aGxucDZya2Z4VlFHbERtZjdRMFoweXhaRHVqczJGVlllRkVhTkQ1MHdYV3c?oc=5",
-      "title": "Super El Niño could cost California an additional $4.7 bn in winter losses - Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeXprNkR0QXdhZW02a2EyT3RleWxlVzNfVVpQQ09pdEs2NnVZdWNjbjhkNnlDeGdJTGlLaEdzWkpfRXJDRzh4ckJKQ3YzNEtmSDF4VHkzNnRRaXRyb2NybE8wcUY2WjUtdTh2WS1BUmtxcUk0U090aGxucDZya2Z4VlFHbERtZjdRMFoweXhaRHVqczJGVlllRkVhTkQ1MHdYV3c?oc=5",
-      "provider": "Beinsure",
-      "publishedAt": "2026-12-14T23:21:10.000Z",
-      "recordedAt": null,
-      "topic": "California atmospheric river flooding",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zUmZ0M0NWdGxEa0hVY1VHT3VyQkJSZ1BfVzc1N3M1UnVUcnI5MnFLR0Y1ZzQ3cmVJZ3hzSjNWZVFuU1Q1dFNodDFDWE9iVTNHdHdiT2UtQlRGcFY2Z2J2YlZB?oc=5",
-      "title": "Polar Vortex Forecast: Live Maps, Latest Updates, and the Winter 2026/2027 Outlook - Severe Weather Europe",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zUmZ0M0NWdGxEa0hVY1VHT3VyQkJSZ1BfVzc1N3M1UnVUcnI5MnFLR0Y1ZzQ3cmVJZ3hzSjNWZVFuU1Q1dFNodDFDWE9iVTNHdHdiT2UtQlRGcFY2Z2J2YlZB?oc=5",
-      "provider": "Severe Weather Europe",
-      "publishedAt": "2026-12-14T22:58:58.000Z",
-      "recordedAt": null,
-      "topic": "polar vortex winter North America",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZTE4Qm1fQU9xazFrMWpFRHB4a1l4aTFMZFRsaWRtUm54MWVVanRIYXRnOWlmUWlWNEtiMlNvUWc4eDJ2VlA5bXdpbnJwXzdHaFZWYXloVElBaUI0OVpDMXF1b3dKdDZjM0trMTV4bnBuVE8tZGZxT2tlYk9lblNnSGg4UTVVRWZ2cEpodjNnUGRVS1BMWXV4YnViVWhTd9IBowFBVV95cUxQMkV4ZEpwSWdxcW1IM1MxaEhQOUZTTzZLSEZSbTg1TElGd3o1WHpma1drOXZWRU1PTjNlV2ZsTE1USlFFckpKWGF0SUJHMm5GeUJtVjZmSEZJUXlNVFlRVzMwOVlfMHNUOUxNLXpGYUFwdjg1TTlzdDB4dFNuclg0QkNxWW1jRk9fNjZ1b05JaDl4MkR6ajhoVzBabG1fNTNReWhj?oc=5",
-      "title": "Hawaii's Kilauea puts on fiery display with towering lava fountains during 58th eruption episode - FOX Weather",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZTE4Qm1fQU9xazFrMWpFRHB4a1l4aTFMZFRsaWRtUm54MWVVanRIYXRnOWlmUWlWNEtiMlNvUWc4eDJ2VlA5bXdpbnJwXzdHaFZWYXloVElBaUI0OVpDMXF1b3dKdDZjM0trMTV4bnBuVE8tZGZxT2tlYk9lblNnSGg4UTVVRWZ2cEpodjNnUGRVS1BMWXV4YnViVWhTd9IBowFBVV95cUxQMkV4ZEpwSWdxcW1IM1MxaEhQOUZTTzZLSEZSbTg1TElGd3o1WHpma1drOXZWRU1PTjNlV2ZsTE1USlFFckpKWGF0SUJHMm5GeUJtVjZmSEZJUXlNVFlRVzMwOVlfMHNUOUxNLXpGYUFwdjg1TTlzdDB4dFNuclg0QkNxWW1jRk9fNjZ1b05JaDl4MkR6ajhoVzBabG1fNTNReWhj?oc=5",
-      "provider": "FOX Weather",
-      "publishedAt": "2026-12-14T21:42:53.000Z",
-      "recordedAt": null,
-      "topic": "volcano eruption USGS",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VTVlQM0JPQTB3LXJqanAzLXNaUllxZ2dMakxUN1k1UUdLOG1nUXdJdEhabTlfNVRHR1M5anBCdTd4cXhWaV9ZYVVwaC1MRERkWmhpWlhLdzg2ZXhnY2dCcFJ6VzdwcFRSWGI5LW1sUi1nYi1xVGUyOA?oc=5",
-      "title": "2026 Earthquakes by the Numbers: 14 Major Quakes and Where They Hit - Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VTVlQM0JPQTB3LXJqanAzLXNaUllxZ2dMakxUN1k1UUdLOG1nUXdJdEhabTlfNVRHR1M5anBCdTd4cXhWaV9ZYVVwaC1MRERkWmhpWlhLdzg2ZXhnY2dCcFJ6VzdwcFRSWGI5LW1sUi1nYi1xVGUyOA?oc=5",
-      "provider": "Around Prague",
-      "publishedAt": "2026-12-14T20:39:39.000Z",
-      "recordedAt": null,
-      "topic": "USGS earthquake tsunami",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwV2RFaWlKb2dTRkt1cjloUkl1eU5WbnBWV2lJbkdTQXdoajMzVzMxVWpCc1NrV05CZHE5Vjc3dEJQUExHMDFlLUcweW45SHNObXZEUlk3c0VlNFlyUjlvd3R2YW5FUUF1clRlazhVZ1NuQm9Ha2lV?oc=5",
-      "title": "Powerful storm charges across US as 210 million face severe weather, flooding and snow - AOL.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwV2RFaWlKb2dTRkt1cjloUkl1eU5WbnBWV2lJbkdTQXdoajMzVzMxVWpCc1NrV05CZHE5Vjc3dEJQUExHMDFlLUcweW45SHNObXZEUlk3c0VlNFlyUjlvd3R2YW5FUUF1clRlazhVZ1NuQm9Ha2lV?oc=5",
-      "provider": "AOL.co.uk",
-      "publishedAt": "2026-12-14T20:16:48.000Z",
-      "recordedAt": null,
-      "topic": "UK flooding storm",
-      "image": null,
-      "kind": "News reference",
-      "license": "Source link only; permission required for footage"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vN05oX0xodnd3OG1nS3J1WWdDUnN0dzlncHo5ejdDWW1kdG16QlByalZJLUhPclpoX1Q3VmdIRXlURW5tRmlzSndITnlvRkFjSjEyUWRTWnc0bXkycTRDT0FDVnl6dDEweWhfWVg2N0NoR0Zqa25r?oc=5",
-      "title": "Could the Polar Vortex return? What to expect this winter - Belleville News-Democrat",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vN05oX0xodnd3OG1nS3J1WWdDUnN0dzlncHo5ejdDWW1kdG16QlByalZJLUhPclpoX1Q3VmdIRXlURW5tRmlzSndITnlvRkFjSjEyUWRTWnc0bXkycTRDT0FDVnl6dDEweWhfWVg2N0NoR0Zqa25r?oc=5",
-      "provider": "Belleville News-Democrat",
-      "publishedAt": "2026-12-14T19:59:00.000Z",
-      "recordedAt": null,
-      "topic": "polar vortex winter North America",
       "image": null,
       "kind": "News reference",
       "license": "Source link only; permission required for footage"
